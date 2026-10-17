@@ -73,6 +73,21 @@
 			<baseChance>2.5</baseChance>			
 		</value>
 	</Operation>
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="Necronoid_CenterDropRaid"]/minThreatPoints</xpath>
+		<value>
+			<minThreatPoints>600</minThreatPoints>			
+		</value>
+	</Operation>
+	
+	<!-- ======================== Necronoid Raid ======================== -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/IncidentDef[defName="Necronoid_Horde"]/minThreatPoints</xpath>
+		<value>
+			<minThreatPoints>550</minThreatPoints>		
+		</value>
+	</Operation>
 
 	<!-- ======================== Necronoid Biomass ======================== -->
 	<Operation Class="PatchOperationReplace">
