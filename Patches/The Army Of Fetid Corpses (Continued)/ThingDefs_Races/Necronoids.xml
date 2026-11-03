@@ -218,9 +218,9 @@
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_FetidSoldier"]/statBases</xpath>
 		<value>
-			<AimingAccuracy>0.90</AimingAccuracy>
+			<AimingAccuracy>1.0</AimingAccuracy>
 			<ShootingAccuracyPawn>1.0</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.10</NightVisionEfficiency>
+			<NightVisionEfficiency>0.75</NightVisionEfficiency>
 		</value>
 	</Operation>
 	
@@ -259,7 +259,7 @@
 		<value>
 			<AimingAccuracy>1.25</AimingAccuracy>
 			<ShootingAccuracyPawn>1.25</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.20</NightVisionEfficiency>
+			<NightVisionEfficiency>0.75</NightVisionEfficiency>
 		</value>
 	</Operation>	
 	
@@ -291,7 +291,7 @@
 		<value>
 			<AimingAccuracy>1.0</AimingAccuracy>
 			<ShootingAccuracyPawn>1.0</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.20</NightVisionEfficiency>
+			<NightVisionEfficiency>0.9</NightVisionEfficiency>
 		</value>
 	</Operation>
 	
@@ -330,7 +330,7 @@
 		<value>
 			<AimingAccuracy>1.25</AimingAccuracy>
 			<ShootingAccuracyPawn>1.15</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.75</NightVisionEfficiency>
+			<NightVisionEfficiency>0.9</NightVisionEfficiency>
 			<MeleeDodgeChance>0.25</MeleeDodgeChance>
 			<MeleeCritChance>0.05</MeleeCritChance>
 			<MeleeParryChance>0.45</MeleeParryChance>
@@ -355,6 +355,13 @@
 		<xpath>Defs/ThingDef[defName="Necronoid_FetidMarine"]/statBases/ArmorRating_Blunt</xpath>
 		<value>
 			<ArmorRating_Blunt>42.0</ArmorRating_Blunt>
+		</value>
+	</Operation>	
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_FetidMarine"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.54</ArmorRating_Heat>
 		</value>
 	</Operation>	
 	
@@ -522,7 +529,7 @@
 		<value>
 			<AimingAccuracy>1.0</AimingAccuracy>
 			<ShootingAccuracyPawn>1.0</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.45</NightVisionEfficiency>
+			<NightVisionEfficiency>1.0</NightVisionEfficiency>
 		</value>
 	</Operation>
 	
@@ -539,12 +546,19 @@
 			<ArmorRating_Blunt>15</ArmorRating_Blunt>
 		</value>
 	</Operation>	
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_BloatedOgre"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</value>
+	</Operation>	
 	
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_BloatedOgre"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>5500</Durability>
+				<Durability>5000</Durability>
 				<Regenerates>true</Regenerates>
 				<RegenInterval>60</RegenInterval>
 				<RegenValue>5</RegenValue>
@@ -597,13 +611,20 @@
 		<value>
 			<ArmorRating_Blunt>18</ArmorRating_Blunt>
 		</value>
-	</Operation>	
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_BloodLetterGhoul"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</value>
+	</Operation>
 	
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_BloodLetterGhoul"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>5000</Durability>
+				<Durability>7000</Durability>
 				<Regenerates>false</Regenerates>
 				<MinArmorPct>0.05</MinArmorPct>
 			</li>
@@ -641,7 +662,7 @@
 		<value>
 			<baseHealthScale>15</baseHealthScale>
 		</value>
-	</Operation>				
+	</Operation>
 	
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="Necronoid_ExecutionerGhoul"]/statBases/ArmorRating_Sharp</xpath>
@@ -656,12 +677,19 @@
 			<ArmorRating_Blunt>16</ArmorRating_Blunt>
 		</value>
 	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_ExecutionerGhoul"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</value>
+	</Operation>
 	
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_ExecutionerGhoul"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>7500</Durability>
+				<Durability>9500</Durability>
 				<Regenerates>false</Regenerates>
 				<MinArmorPct>0.25</MinArmorPct>
 			</li>
@@ -673,7 +701,7 @@
 		<value>
 			<combatPower>2750</combatPower>
 		</value>
-	</Operation-->	
+	</Operation-->
 	
 	
 		<!-- ======================== Flesh tyrant ======================== -->
@@ -682,7 +710,7 @@
 		<value>
 			<baseHealthScale>20</baseHealthScale>
 		</value>
-	</Operation>	
+	</Operation>
 	
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="Necronoid_FleshTyrant"]/statBases/ArmorRating_Sharp</xpath>
@@ -696,14 +724,20 @@
 		<value>
 			<ArmorRating_Blunt>16</ArmorRating_Blunt>
 		</value>
-	</Operation>	
+	</Operation>
 
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_FleshTyrant"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</value>
+	</Operation>
 
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_FleshTyrant"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>7000</Durability>
+				<Durability>10000</Durability>
 				<Regenerates>false</Regenerates>
 				<MinArmorPct>0.3</MinArmorPct>
 			</li>
@@ -763,12 +797,19 @@
 			<ArmorRating_Blunt>18</ArmorRating_Blunt>
 		</value>
 	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_CrazedButcher"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+		</value>
+	</Operation>
 	
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_CrazedButcher"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>6000</Durability>
+				<Durability>9000</Durability>
 				<Regenerates>true</Regenerates>
 				<RegenInterval>60</RegenInterval>
 				<RegenValue>5</RegenValue>
@@ -830,12 +871,19 @@
 			<ArmorRating_Blunt>21</ArmorRating_Blunt>
 		</value>
 	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Necronoid_Wendigo"]/statBases/ArmorRating_Heat</xpath>
+		<value>
+			<ArmorRating_Heat>0.6</ArmorRating_Heat>
+		</value>
+	</Operation>
 	
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Necronoid_Wendigo"]/comps</xpath>
 		<value>
 			<li Class="CombatExtended.CompProperties_ArmorDurability">
-				<Durability>6000</Durability>
+				<Durability>12000</Durability>
 				<Regenerates>true</Regenerates>
 				<RegenInterval>180</RegenInterval>
 				<RegenValue>20</RegenValue>
