@@ -27,17 +27,11 @@
 				<li Class="CombatExtended.ToolCE">
 					<label>muzzle</label>
 					<capacities>
-						<li>Cut</li>
+						<li>NecronoidCut</li>
 					</capacities>
 					<power>8</power>
-					<extraMeleeDamages>
-						<li>
-							<def>NecronoidCutDamage</def>
-							<amount>2</amount>
-							<chance>0.25</chance>
-						</li>
-					</extraMeleeDamages>
 					<cooldownTime>1.6</cooldownTime>
+					<chanceFactor>0.15</chanceFactor>
 					<armorPenetrationSharp>4.5</armorPenetrationSharp>
 					<armorPenetrationBlunt>0.9</armorPenetrationBlunt>
 					<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
@@ -259,9 +253,8 @@
 			<hasStandardCommand>True</hasStandardCommand>
 			<warmupTime>2.11</warmupTime>
 			<range>20</range>
-			<!--burstShotCount>1</burstShotCount-->
 			<muzzleFlashScale>10</muzzleFlashScale>
-			<recoilAmount>2.97</recoilAmount>
+			<recoilAmount>0.9</recoilAmount>
 			<defaultProjectile>Bullet_Bone_Plague</defaultProjectile>						
 			<soundCast>Shot_Necronoid_Shotgun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
@@ -272,65 +265,5 @@
 		<weaponTags>
 			<li>CE_AI_AOE</li>
 		</weaponTags>
-	</Operation>
-	
-		<!-- ======================== Necro turrer ======================== -->
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/thingClass</xpath>
-		<value>
-			<thingClass>CombatExtended.Building_TurretGunCE</thingClass>
-		</value>
-	</Operation>
-	
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/statBases</xpath>
-		<value>
-			<AimingAccuracy>0.65</AimingAccuracy>
-			<SightsEfficiency>1.0</SightsEfficiency>
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/statBases/ShootingAccuracyTurret</xpath>
-		<value>
-			<ShootingAccuracyTurret>1.15</ShootingAccuracyTurret>
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/fillPercent</xpath>
-		<value>
-			<fillPercent>0.85</fillPercent> 
-		</value>
-	</Operation>
-	
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="Gun_NecroTurret"]/statBases</xpath>
-		<value>
-			<SwayFactor>1.75</SwayFactor>
-			<Recoil>1.35</Recoil>
-			<ShotSpread>0.15</ShotSpread>   
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="Gun_NecroTurret"]/verbs</xpath>
-		<value>
-			<verbs>
-				<li Class="CombatExtended.VerbPropertiesCE">
-					<verbClass>CombatExtended.Verb_ShootCE</verbClass>
-					<hasStandardCommand>True</hasStandardCommand>
-					<warmupTime>2.5</warmupTime>
-					<range>36</range>
-					<burstShotCount>5</burstShotCount>
-					<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-					<muzzleFlashScale>5</muzzleFlashScale>
-					<recoilAmount>1.28</recoilAmount>
-					<defaultProjectile>Bullet_Bone_Turret</defaultProjectile>
-					<soundCast>Shot_Necronoid_Pistol</soundCast>
-					<soundCastTail>GunTail_Light</soundCastTail>
-				</li>
-			</verbs>
-		</value>
 	</Operation>
 </Patch>
