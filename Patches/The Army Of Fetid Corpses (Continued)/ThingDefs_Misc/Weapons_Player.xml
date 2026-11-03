@@ -779,7 +779,7 @@
 	</Operation>
 	
 	<Operation Class="PatchOperationRemove">
-		<xpath>Defs/ThingDef[ defName="Gun_CleansingRocketLauncher"]/comps/li[@Class="Necro.CompProperties_ReloadableWeapon"]</xpath> 
+		<xpath>Defs/ThingDef[defName="Gun_CleansingRocketLauncher"]/comps/li[@Class="Necro.CompProperties_ReloadableWeapon"]</xpath> 
 	</Operation>			
 
 	<Operation Class="PatchOperationRemove">
