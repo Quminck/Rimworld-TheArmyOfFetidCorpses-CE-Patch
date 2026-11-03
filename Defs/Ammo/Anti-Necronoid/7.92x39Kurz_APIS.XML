@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>			
+
+			<!-- =================== Ammo ===================-->
+			
+		<ThingDef Class="CombatExtended.AmmoDef" ParentName="792x33mmKurzBase">
+			<defName>Ammo_792x33Kurz_UN</defName>
+			<label>7.92x33mm Kurz (AP-I-S)</label>
+			<graphicData>
+				<texPath>Things/Ammo/Rifle/Incendiary</texPath>
+				<graphicClass>Graphic_StackCount</graphicClass>
+			</graphicData>
+			<statBases>
+				<Mass>0.02</Mass>
+			</statBases>
+			<ammoClass>IncendiarySpecial</ammoClass>
+			<cookOffProjectile>Bullet_792x33Kurz_UN</cookOffProjectile>
+		</ThingDef>
+		
+			<!-- ================== Projectiles ================== -->
+			
+	<ThingDef ParentName="Base792x33mmKurzBullet">
+		<defName>Bullet_792x33Kurz_UN</defName>
+		<label>7.92x33mm Kurz (AP-I-S) bullet</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>9</damageAmountBase>
+			<armorPenetrationSharp>10</armorPenetrationSharp>
+			<armorPenetrationBlunt>37.54</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Flame</def>
+					<amount>11</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+	
+			<!-- ==================== Recipes ========================== -->
+			
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
+		<defName>MakeAmmo_792x33Kurz_UN</defName>
+		<label>make 7.92x33mm Kurz (AP-I-S) cartridge x500</label>
+		<description>Craft 500 7.92x33mm Kurz (AP-I-S) cartridges.</description>
+		<jobString>Making 7.92x33mm Kurz (AP-I-S) cartridges</jobString>
+		<researchPrerequisite>IncendiaryWeapons</researchPrerequisite>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Prometheum</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_792x33Kurz_UN>500</Ammo_792x33Kurz_UN>
+		</products>
+		<workAmount>3300</workAmount>
+	</RecipeDef>
+	
+</Defs>
+	

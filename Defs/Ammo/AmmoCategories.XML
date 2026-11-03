@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>IncendiarySpecial</defName>
+		<label>armor-piercing incendiary - Specialized</label>
+		<labelShort>AP-I-S</labelShort>
+		<description>A modified AP-I round hastily developed at the beginning of the Necronoid outbreak. It can ignite targets on impact, causing them to catch fire.</description>
+		<advanced>true</advanced>
+	</CombatExtended.AmmoCategoryDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>CleansingRound</defName>
+		<label>Cleansing</label>
+		<labelShort>CL</labelShort>
+		<description>An experimental round specifically designed to combat Necronoid threats.</description>
+		<advanced>true</advanced>			
+	</CombatExtended.AmmoCategoryDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>CleansingBuckshot</defName>
+		<label>buckshot (Cleansing)</label>
+		<labelShort>Buck-CL</labelShort>
+		<description>An experimental round specifically designed to combat Necronoid threats.</description>
+		<advanced>true</advanced>			
+	</CombatExtended.AmmoCategoryDef>		
+	
+	<CombatExtended.AmmoCategoryDef>
+		<defName>CleansingSlug</defName>
+		<label>Slug (Cleansing)</label>
+		<labelShort>Slug-CL</labelShort>
+		<description>An experimental round specifically designed to combat Necronoid threats.</description>
+		<advanced>true</advanced>			
+	</CombatExtended.AmmoCategoryDef>			
+		
+		<!-- DLC -->
+		
+	<CombatExtended.AmmoCategoryDef>
+		<defName>PrometheumSpecial</defName>
+		<label>Hellfire Gel</label>
+		<labelShort>HfG</labelShort>
+		<description>A highly concentrated incendiary gel designed to burn necronoids to ash.</description>
+		<advanced>true</advanced>
+	</CombatExtended.AmmoCategoryDef>
+	
+	<CombatExtended.AmmoCategoryDef>
+		<defName>ToxicAmmo</defName>
+		<label>Toxic Ammo</label>
+		<labelShort>TA</labelShort>
+		<description>A toxic ammunition made from chemically neutralized Necronoid biological material. It is the result of numerous attempts to replicate Necronoid technology.</description>
+	</CombatExtended.AmmoCategoryDef>
+	
+</Defs>
+	
