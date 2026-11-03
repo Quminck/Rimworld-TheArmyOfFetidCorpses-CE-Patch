@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	
+		<!-- ======================== Necro turrer ======================== -->
+		
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/thingClass</xpath>
+		<value>
+			<thingClass>CombatExtended.Building_TurretGunCE</thingClass>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/fillPercent</xpath>
+		<value>
+			<fillPercent>0.85</fillPercent> 
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/statBases</xpath>
+		<value>
+			<AimingAccuracy>1.0</AimingAccuracy>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/statBases/ShootingAccuracyTurret</xpath>
+		<value>
+			<ShootingAccuracyTurret>0.8</ShootingAccuracyTurret>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Turret_NecroTurret"]/building/turretBurstCooldownTime</xpath>
+		<value>
+			<turretBurstCooldownTime>4.0</turretBurstCooldownTime>
+		</value>
+	</Operation>
+	
+	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+		<defName>Gun_NecroTurret</defName>
+		<statBases>
+			<ShotSpread>0.09</ShotSpread>
+			<SwayFactor>1.75</SwayFactor>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0.2</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>4.0</RangedWeapon_Cooldown>
+		</statBases>
+		<Properties>
+			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<recoilAmount>1.15</recoilAmount>
+			<warmupTime>2.5</warmupTime>
+			<minRange>2</minRange>
+			<range>40</range>
+			<burstShotCount>10</burstShotCount>
+			<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<defaultProjectile>Bullet_Bone_Turret</defaultProjectile>
+			<soundCast>Shot_Necronoid_Pistol</soundCast>
+			<recoilPattern>Mounted</recoilPattern>
+		</Properties>
+		<FireModes>
+			<aiAimMode>AimedShot</aiAimMode>
+		</FireModes>
+	</Operation>
+</Patch>
