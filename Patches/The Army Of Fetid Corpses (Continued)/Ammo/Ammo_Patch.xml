@@ -40,33 +40,4 @@
 			<Ammo_20x105_Cl>Bullet_20x105_Cl</Ammo_20x105_Cl>
 		</value>
 	</Operation>
-	
-		<!-- ================= Plague bile ================= -->
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/DamageDef[defName="PlagueBile"]/hediff</xpath>
-		<value>
-			<hediff>ChemicalBurn</hediff>
-		</value>
-	</Operation>				
-		
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/DamageDef[defName="PlagueBile"]/hediffSolid</xpath>
-		<value>
-			<hediffSolid>ChemicalBurn</hediffSolid>
-		</value>
-	</Operation>	
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/DamageDef[defName="PlagueBile"]/defaultDamage</xpath>
-		<value>
-			<defaultDamage>0</defaultDamage>
-		</value>
-	</Operation>	
-
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/DamageDef[defName="PlagueBile"]/additionalHediffs/li/severityPerDamageDealt</xpath>
-		<value>
-				<severityPerDamageDealt>0.003</severityPerDamageDealt>
-		</value>
-	</Operation>
 </Patch>
