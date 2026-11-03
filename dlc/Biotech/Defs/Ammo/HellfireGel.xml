@@ -1,12 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Defs>	
-	<CombatExtended.AmmoCategoryDef>
-		<defName>PrometheumSpecial</defName>
-		<label>Hellfire Gel</label>
-		<labelShort>HfG</labelShort>
-		<description>A highly concentrated incendiary gel designed to burn necronoids to ash.</description>
-		<advanced>true</advanced>
-	</CombatExtended.AmmoCategoryDef>
 		
 		<!-- ==================== AmmoSet ========================== -->
 	
