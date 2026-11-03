@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	
+		<!-- ==================== AmmoSet ========================== -->
+  
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_Rifle_Bone_Craftable</defName> 
+		<label>Toxic assault round</label>
+		<ammoTypes>
+			<Ammo_Rifle_Bone_Craftable>Bullet_Rifle_Bone_Craftable</Ammo_Rifle_Bone_Craftable>	
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+					
+		<!-- ==================== Ammo ========================== -->
+ 
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+		<defName>Ammo_Rifle_Bone_Craftable</defName>                                
+		<label>Toxic rifle round</label>
+		<description>A makeshift rifle round containing a highly toxic compound. Safe from the infection, but extremely toxic to living organisms.</description>
+		<statBases>
+			<Mass>0.02</Mass>
+			<Bulk>0.02</Bulk>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Ammo/Toxic/Assault</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+		</tradeTags>
+		<ammoClass>ToxicAmmo</ammoClass>
+		<thingCategories>
+			<li>AmmoRifles</li>    
+		</thingCategories>         
+	</ThingDef>
+	
+		<!-- =================== Projectiles ===================-->
+	
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>Bullet_Rifle_Bone_Craftable</defName>                              
+		<label>toxic bullet</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Infected</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.0, 1.0)</drawSize> 			
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>BulletToxic</damageDef>
+			<damageAmountBase>10</damageAmountBase>
+			<armorPenetrationSharp>10.0</armorPenetrationSharp>
+			<armorPenetrationBlunt>3.0</armorPenetrationBlunt>
+			<speed>120</speed>
+			<dropsCasings>false</dropsCasings>
+		</projectile>
+	</ThingDef>
+	
+		<!-- =================== Recipes ===================-->
+				
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_Rifle_Bone_Craftable</defName>
+		<label>make toxic round x150</label>
+		<description>Craft 150 toxic rounds.</description>
+		<jobString>Making toxic rounds</jobString>
+		<researchPrerequisite>NecroWeapons</researchPrerequisite>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Necro_Meat</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Neutroamine</li>
+					</thingDefs>
+				</filter>
+				<count>3</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentIndustrial</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>			
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Necro_Meat</li>
+				<li>Neutroamine</li>
+				<li>ComponentIndustrial</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_Rifle_Bone_Craftable>150</Ammo_Rifle_Bone_Craftable>
+		</products>
+		<workAmount>7200</workAmount>
+	</RecipeDef>
+	
+</Defs>
