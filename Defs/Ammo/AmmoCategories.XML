@@ -31,9 +31,17 @@
 		<labelShort>Slug-CL</labelShort>
 		<description>An experimental round specifically designed to combat Necronoid threats.</description>
 		<advanced>true</advanced>			
-	</CombatExtended.AmmoCategoryDef>			
+	</CombatExtended.AmmoCategoryDef>	
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>CleansingRocket</defName>
+		<label>Cleansing HEAT</label>
+		<labelShort>C-HEAT</labelShort>
+		<description>A specialized HEAT rocket designed to destroy heavily mutated necronoids.</description>
+		<advanced>true</advanced>
+	</CombatExtended.AmmoCategoryDef>
 		
-		<!-- DLC -->
+		<!--==========================  DLC ========================== -->
 		
 	<CombatExtended.AmmoCategoryDef>
 		<defName>PrometheumSpecial</defName>
