@@ -1,6 +1,6 @@
 # Rimworld - The Army Of Fetid Corpses (Continued) - Combat Extended Patch
 
-Compatibility patch for RimWorld 1.6 that adapts **The Army Of Fetid Corpses (Continued)** to work with **Combat Extended**.
+**Combat Extended** compatibility patch for RimWorld 1.7 **The Army Of Fetid Corpses (Continued)**
 
 ## License
 This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License [(CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
