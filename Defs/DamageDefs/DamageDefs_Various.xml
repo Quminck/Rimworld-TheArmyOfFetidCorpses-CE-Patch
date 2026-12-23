@@ -6,7 +6,6 @@
 		<label>infected bite</label>
 		<hediff>Bite</hediff>
 	</DamageDef>
-	
 	<ToolCapacityDef>
 		<defName>NecronoidBite</defName>
 		<label>necronoid bite</label>
