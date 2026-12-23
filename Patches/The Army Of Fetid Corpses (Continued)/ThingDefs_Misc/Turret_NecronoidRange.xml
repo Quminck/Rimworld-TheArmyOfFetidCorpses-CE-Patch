@@ -41,10 +41,10 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_NecroTurret</defName>
 		<statBases>
-			<ShotSpread>0.09</ShotSpread>
 			<SwayFactor>1.75</SwayFactor>
+			<ShotSpread>0.09</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.2</NightVisionEfficiency_Weapon> 
+			<NightVisionEfficiency_Weapon>0.5</NightVisionEfficiency_Weapon> 
 			<RangedWeapon_Cooldown>4.0</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
@@ -53,14 +53,18 @@
 			<recoilAmount>1.15</recoilAmount>
 			<warmupTime>2.5</warmupTime>
 			<minRange>2</minRange>
-			<range>40</range>
+			<range>48</range>
 			<burstShotCount>10</burstShotCount>
 			<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-			<muzzleFlashScale>9</muzzleFlashScale>
+			<muzzleFlashScale>5</muzzleFlashScale>
 			<defaultProjectile>Bullet_Bone_Turret</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<recoilPattern>Mounted</recoilPattern>
 		</Properties>
+		</Properties>
+			<magazineSize>50</magazineSize>
+			<reloadTime>4</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode>
 		</FireModes>

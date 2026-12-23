@@ -44,15 +44,15 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_Craftable_BoneshardRifle</defName>
 		<statBases>
-			<Mass>3.7</Mass>
-			<Bulk>11.6</Bulk>
-			<SightsEfficiency>1</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.33</SwayFactor>
-			<ShotSpread>0.08</ShotSpread>
-			<RangedWeapon_Cooldown>0.75</RangedWeapon_Cooldown>
+			<Mass>3.8</Mass>
+			<Bulk>8.7</Bulk>
 			<MarketValue>1600</MarketValue>
-			<WorkToMake>78000</WorkToMake>								
+			<WorkToMake>78000</WorkToMake>	
+			<SwayFactor>1.25</SwayFactor>
+			<ShotSpread>0.09</ShotSpread>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
 			<Steel>45</Steel>
@@ -63,21 +63,20 @@
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
-			<warmupTime>1</warmupTime>
-			<range>50</range>
+			<recoilAmount>1.7</recoilAmount>
+			<warmupTime>1.5</warmupTime>
+			<range>54</range>
 			<burstShotCount>5</burstShotCount>
-			<ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-			<muzzleFlashScale>2</muzzleFlashScale>
-			<recoilAmount>1.34</recoilAmount>
-			<defaultProjectile>Bullet_Rifle_Bone_Craftable</defaultProjectile>
+			<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<defaultProjectile>Bullet_ToxicRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
 			<magazineSize>30</magazineSize>
 			<reloadTime>4</reloadTime>
-			<ammoSet>AmmoSet_Rifle_Bone_Craftable</ammoSet> 
+			<ammoSet>AmmoSet_ToxicRifle</ammoSet> 
 		</AmmoUser>
 		<FireModes>
 			<aimedBurstShotCount>3</aimedBurstShotCount>
@@ -92,15 +91,15 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_Craftable_AdvancedBoneshardRifle</defName>
 		<statBases>
-			<Mass>3.95</Mass>
-			<Bulk>12.1</Bulk>
-			<SightsEfficiency>1</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.0</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.26</SwayFactor>
-			<ShotSpread>0.06</ShotSpread>
-			<RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+			<Mass>4.25</Mass>
+			<Bulk>9.3</Bulk>
 			<MarketValue>2250</MarketValue>
-			<WorkToMake>111000</WorkToMake>								
+			<WorkToMake>111000</WorkToMake>	
+			<SwayFactor>1.15</SwayFactor>
+			<ShotSpread>0.08</ShotSpread>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
 			<Steel>50</Steel>
@@ -111,24 +110,23 @@
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
-			<warmupTime>1.2</warmupTime>
-			<range>54</range>
-			<burstShotCount>8</burstShotCount>
-			<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-			<muzzleFlashScale>2</muzzleFlashScale>
-			<recoilAmount>1.26</recoilAmount>
-			<defaultProjectile>Bullet_Rifle_Bone_Craftable</defaultProjectile>
+			<recoilAmount>1.55</recoilAmount>
+			<warmupTime>1.5</warmupTime>
+			<range>48</range>
+			<burstShotCount>5</burstShotCount>
+			<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<defaultProjectile>Bullet_ToxicRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
-			<magazineSize>48</magazineSize>
-			<reloadTime>4.9</reloadTime>
-			<ammoSet>AmmoSet_Rifle_Bone_Craftable</ammoSet>              
+			<magazineSize>30</magazineSize>
+			<reloadTime>4</reloadTime>
+			<ammoSet>AmmoSet_ToxicRifle</ammoSet>              
 		</AmmoUser>
 		<FireModes>
-			<aimedBurstShotCount>4</aimedBurstShotCount>
+			<aimedBurstShotCount>3</aimedBurstShotCount>
 			<aiAimMode>AimedShot</aiAimMode> 
 		</FireModes>
 		<weaponTags>
@@ -140,15 +138,15 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_Craftable_BoneshardShotgun</defName>
 		<statBases>
-			<Mass>4.1</Mass>
-			<Bulk>11.6</Bulk>
-			<SightsEfficiency>1</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.0</NightVisionEfficiency_Weapon>
-			<SwayFactor>1.43</SwayFactor>
-			<ShotSpread>0.13</ShotSpread>
-			<RangedWeapon_Cooldown>0.75</RangedWeapon_Cooldown>
+			<Mass>3.4</Mass>
+			<Bulk>9.2</Bulk>
 			<MarketValue>1500</MarketValue>
-			<WorkToMake>75000</WorkToMake>								
+			<WorkToMake>75000</WorkToMake>	
+			<SwayFactor>1.3</SwayFactor>
+			<ShotSpread>0.17</ShotSpread>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
 			<Steel>50</Steel>
@@ -159,21 +157,19 @@
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
-			<warmupTime>1.15</warmupTime>
-			<range>18</range>
-			<burstShotCount>1</burstShotCount>
-			<muzzleFlashScale>2</muzzleFlashScale>
-			<recoilAmount>2.67</recoilAmount>
-			<defaultProjectile>Bullet_Shotgun_Bone_Craftable</defaultProjectile>
+			<recoilAmount>2.6</recoilAmount>
+			<warmupTime>1.5</warmupTime>
+			<range>15</range>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<defaultProjectile>Bullet_ToxicBuckshot</defaultProjectile>
 			<soundCast>Shot_Necronoid_Shotgun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
-			<magazineSize>7</magazineSize>
-			<reloadTime>0.75</reloadTime>
+			<magazineSize>8</magazineSize>
 			<reloadOneAtATime>True</reloadOneAtATime>
-			<ammoSet>AmmoSet_Shotgun_Bone_Craftable</ammoSet>
+			<reloadTime>0.8</reloadTime>
+			<ammoSet>AmmoSet_ToxicShotgun</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aiAimMode>Snapshot</aiAimMode> 
@@ -187,15 +183,15 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_Craftable_BoneshardSniperRifle</defName>
 		<statBases>
-			<Mass>5.2</Mass>
-			<Bulk>12.5</Bulk>
-			<SightsEfficiency>2.5</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.0</NightVisionEfficiency_Weapon> 
-			<SwayFactor>0.71</SwayFactor>
-			<ShotSpread>0.04</ShotSpread>
-			<RangedWeapon_Cooldown>1.15</RangedWeapon_Cooldown>
+			<Mass>4.2</Mass>
+			<Bulk>11.5</Bulk>
 			<MarketValue>1950</MarketValue>
-			<WorkToMake>85000</WorkToMake>								
+			<WorkToMake>85000</WorkToMake>	
+			<SwayFactor>1.45</SwayFactor>
+			<ShotSpread>0.04</ShotSpread>
+			<SightsEfficiency>1.50</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
 			<Steel>50</Steel>
@@ -206,12 +202,10 @@
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+			<recoilAmount>2.45</recoilAmount>
 			<warmupTime>1.7</warmupTime>
-			<range>72</range>
-			<burstShotCount>1</burstShotCount>
-			<muzzleFlashScale>2</muzzleFlashScale>
-			<recoilAmount>1.37</recoilAmount>
+			<range>68</range>
+			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_Sniper_Bone_Craftable</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
@@ -233,15 +227,15 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible"> 
 		<defName>Gun_Craftable_BoneshardRapidBlaster</defName>
 		<statBases>
-			<Mass>23</Mass>
-			<Bulk>10</Bulk>
-			<SightsEfficiency>1</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.0</NightVisionEfficiency_Weapon>
-			<SwayFactor>3.17</SwayFactor>
-			<ShotSpread>0.06</ShotSpread>
-			<RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+			<Mass>21.5</Mass>
+			<Bulk>15.4</Bulk>
 			<MarketValue>2650</MarketValue>
-			<WorkToMake>125000</WorkToMake>								
+			<WorkToMake>125000</WorkToMake>	
+			<SwayFactor>2.8</SwayFactor>
+			<ShotSpread>0.12</ShotSpread>
+			<SightsEfficiency>1.2</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
 			<Steel>75</Steel>
@@ -252,21 +246,20 @@
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+			<recoilAmount>1.55</recoilAmount>
 			<warmupTime>2.45</warmupTime>
-			<range>46</range>
-			<burstShotCount>50</burstShotCount>
-			<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-			<muzzleFlashScale>2</muzzleFlashScale>
-			<recoilAmount>1.05</recoilAmount>
-			<defaultProjectile>Bullet_Rifle_Bone_Craftable</defaultProjectile>
+			<range>48</range>
+			<burstShotCount>40</burstShotCount>
+			<ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+			<muzzleFlashScale>9</muzzleFlashScale>
+			<defaultProjectile>Bullet_ToxicRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
 			<magazineSize>250</magazineSize>
-			<reloadTime>6.5</reloadTime>
-			<ammoSet>AmmoSet_Rifle_Bone_Craftable</ammoSet>
+			<reloadTime>8</reloadTime>
+			<ammoSet>AmmoSet_ToxicRifle</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aimedBurstShotCount>10</aimedBurstShotCount>

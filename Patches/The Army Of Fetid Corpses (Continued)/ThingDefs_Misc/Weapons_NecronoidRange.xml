@@ -45,29 +45,33 @@
 		<defName>Gun_BoneshardRifle</defName>
 		<statBases>
 			<Mass>3.8</Mass>
-			<Bulk>9.7</Bulk>
+			<Bulk>8.7</Bulk>
+			<SwayFactor>1.25</SwayFactor>
+			<ShotSpread>0.09</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.1</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.53</SwayFactor>
-			<ShotSpread>0.08</ShotSpread>
-			<RangedWeapon_Cooldown>0.68</RangedWeapon_Cooldown>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<warmupTime>1.1</warmupTime>
-			<range>48</range>
+			<recoilAmount>1.7</recoilAmount>
+			<warmupTime>1.5</warmupTime>
+			<range>54</range>
 			<burstShotCount>5</burstShotCount>
-			<ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-			<muzzleFlashScale>6</muzzleFlashScale>
-			<recoilAmount>1.44</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Rifle</defaultProjectile>
+			<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Medium</soundCastTail>
-		</Properties>	
+		</Properties>
+		<AmmoUser>
+			<magazineSize>30</magazineSize>
+			<reloadTime>4</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode>
-			<aiUseBurstMode>true</aiUseBurstMode>
+			<aiUseBurstMode>false</aiUseBurstMode>
 			<aimedBurstShotCount>3</aimedBurstShotCount>
 		</FireModes>
 		<weaponTags>
@@ -79,30 +83,34 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_AdvancedBoneshardRifle</defName>
 		<statBases>
-			<Mass>3.95</Mass>
-			<Bulk>10.1</Bulk>
-			<SightsEfficiency>1.2</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.25</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.44</SwayFactor>
-			<ShotSpread>0.07</ShotSpread>
-			<RangedWeapon_Cooldown>0.65</RangedWeapon_Cooldown>
+			<Mass>4.25</Mass>
+			<Bulk>9.3</Bulk>
+			<SwayFactor>1.15</SwayFactor>
+			<ShotSpread>0.08</ShotSpread>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>1.3</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<warmupTime>1.2</warmupTime>
-			<range>54</range>
+			<recoilAmount>1.55</recoilAmount>
+			<warmupTime>1.5</warmupTime>
+			<range>48</range>
 			<burstShotCount>5</burstShotCount>
-			<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-			<muzzleFlashScale>6</muzzleFlashScale>
-			<recoilAmount>1.41</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Rifle</defaultProjectile>
+			<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
-			<soundCastTail>GunTail_Medium</soundCastTail>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+		<AmmoUser>
+			<magazineSize>30</magazineSize>
+			<reloadTime>4</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode>
-			<aiUseBurstMode>true</aiUseBurstMode>
+			<aiUseBurstMode>false</aiUseBurstMode>
 			<aimedBurstShotCount>3</aimedBurstShotCount>
 		</FireModes>
 		<weaponTags>
@@ -114,25 +122,30 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_BoneshardShotgun</defName>
 		<statBases>
-			<Mass>3.</Mass>
-			<Bulk>9.1</Bulk>
+			<Mass>3.4</Mass>
+			<Bulk>9.2</Bulk>
+			<SwayFactor>1.3</SwayFactor>
+			<ShotSpread>0.17</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.1</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.40</SwayFactor>
-			<ShotSpread>0.14</ShotSpread>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
 			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<warmupTime>0.95</warmupTime>
+			<recoilAmount>2.6</recoilAmount>
+			<warmupTime>1.5</warmupTime>
 			<range>15</range>
-			<muzzleFlashScale>7</muzzleFlashScale>
-			<recoilAmount>2.86</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Shotgun</defaultProjectile>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedShotgun</defaultProjectile>
 			<soundCast>Shot_Necronoid_Shotgun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+		<AmmoUser>
+			<magazineSize>8</magazineSize>
+			<reloadOneAtATime>true</reloadOneAtATime>
+			<reloadTime>0.8</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>Snapshot</aiAimMode> 
 		</FireModes>
@@ -145,25 +158,29 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_BoneshardSniperRifle</defName>
 		<statBases>
-			<Mass>5.2</Mass>
-			<Bulk>12.5</Bulk>
-			<SightsEfficiency>1.50</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.35</NightVisionEfficiency_Weapon>
-			<SwayFactor>1.21</SwayFactor>
+			<Mass>4.2</Mass>
+			<Bulk>11.5</Bulk>
+			<SwayFactor>1.45</SwayFactor>
 			<ShotSpread>0.04</ShotSpread>
-			<RangedWeapon_Cooldown>1.71</RangedWeapon_Cooldown>
+			<SightsEfficiency>1.50</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
+			<recoilAmount>2.45</recoilAmount>
 			<warmupTime>1.7</warmupTime>
 			<range>68</range>
-			<muzzleFlashScale>8</muzzleFlashScale>
-			<recoilAmount>1.73</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Sniper</defaultProjectile>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedSniper</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+		<AmmoUser>
+			<magazineSize>10</magazineSize>
+			<reloadTime>4</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode> 
 		</FireModes>
@@ -176,27 +193,31 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_BoneshardRapidBlaster</defName>
 		<statBases>
-			<Mass>23</Mass>
-			<Bulk>14</Bulk>
+			<Mass>21.5</Mass>
+			<Bulk>15.4</Bulk>
+			<SwayFactor>2.8</SwayFactor>
+			<ShotSpread>0.12</ShotSpread>
 			<SightsEfficiency>1.2</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.1</NightVisionEfficiency_Weapon>
-			<SwayFactor>2.77</SwayFactor>
-			<ShotSpread>0.06</ShotSpread>
-			<RangedWeapon_Cooldown>0.56</RangedWeapon_Cooldown>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
+			<recoilAmount>1.55</recoilAmount>
 			<warmupTime>2.45</warmupTime>
-			<range>45</range>
+			<range>48</range>
 			<burstShotCount>40</burstShotCount>
 			<ticksBetweenBurstShots>2</ticksBetweenBurstShots>
-			<muzzleFlashScale>7</muzzleFlashScale>
-			<recoilAmount>1.71</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Rifle</defaultProjectile>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedRifle</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+		<AmmoUser>
+			<magazineSize>250</magazineSize>
+			<reloadTime>8</reloadTime>
+		</AmmoUser>
 		<FireModes>			
 			<aiAimMode>Snapshot</aiAimMode> 
 		</FireModes>
@@ -209,25 +230,31 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_BoneshardAutoCannon</defName>
 		<statBases>
-			<Mass>41.5</Mass>
-			<Bulk>16</Bulk>
-			<SightsEfficiency>2.0</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.3</NightVisionEfficiency_Weapon>
-			<SwayFactor>0.93</SwayFactor>
+			<Mass>40</Mass>
+			<Bulk>22</Bulk>
+			<SwayFactor>1.45</SwayFactor>
 			<ShotSpread>0.03</ShotSpread>
-			<RangedWeapon_Cooldown>0.25</RangedWeapon_Cooldown>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<warmupTime>1.20</warmupTime>
-			<range>45</range>
-			<muzzleFlashScale>8</muzzleFlashScale>
-			<recoilAmount>1.01</recoilAmount>
-			<defaultProjectile>Bullet_Bone_AutoCannon</defaultProjectile>
-			<soundCast>Shot_Necronoid_Pistol</soundCast>
+			<recoilAmount>1.9</recoilAmount>
+			<warmupTime>3.0</warmupTime>
+			<range>48</range>
+			<minRange>4</minRange>
+			<burstShotCount>5</burstShotCount>
+			<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+			<defaultProjectile>Bullet_InfectedAutoCannon</defaultProjectile>
+			<soundCast>Shot_Necronoid_Shotgun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+		<AmmoUser>
+			<magazineSize>20</magazineSize>
+			<reloadTime>6</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>Snapshot</aiAimMode>
 		</FireModes>					
@@ -236,29 +263,33 @@
 		</weaponTags>
 	</Operation>
 	
-		<!-- ======================== plague spewer ======================== -->
+	<!-- ======================== plague spewer ======================== -->
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_PlagueSpewer</defName>
 		<statBases>
-			<Mass>3.8</Mass>
-			<Bulk>11.8</Bulk>
-			<SightsEfficiency>1.2</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.1</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.43</SwayFactor>
-			<ShotSpread>0.17</ShotSpread>
-			<RangedWeapon_Cooldown>3.6</RangedWeapon_Cooldown>
+			<Mass>3.6</Mass>
+			<Bulk>8.7</Bulk>
+			<SwayFactor>1.45</SwayFactor>
+			<ShotSpread>0.13</ShotSpread>
+			<SightsEfficiency>1.0</SightsEfficiency>
+			<NightVisionEfficiency_Weapon>0</NightVisionEfficiency_Weapon> 
+			<RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<warmupTime>2.11</warmupTime>
-			<range>20</range>
-			<muzzleFlashScale>10</muzzleFlashScale>
-			<recoilAmount>0.9</recoilAmount>
-			<defaultProjectile>Bullet_Bone_Plague</defaultProjectile>						
+			<recoilAmount>1.75</recoilAmount>
+			<warmupTime>1.25</warmupTime>
+			<range>35</range>
+			<minRange>4</minRange>
+			<muzzleFlashScale>5</muzzleFlashScale>
+			<defaultProjectile>Bullet_InfectedPlague</defaultProjectile>						
 			<soundCast>Shot_Necronoid_Shotgun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
+			<magazineSize>1</magazineSize>
+			<reloadTime>2.5</reloadTime>
+		</AmmoUser>
 		<FireModes>
 			<aiAimMode>SuppressFire</aiAimMode>
 		</FireModes>			

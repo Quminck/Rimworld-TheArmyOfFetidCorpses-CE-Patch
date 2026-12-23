@@ -26,24 +26,23 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_MilitorScopedRifle</defName>
 		<statBases>
-			<Mass>4.25</Mass>
-			<Bulk>12.0</Bulk>
+			<Mass>3.95</Mass>
+			<Bulk>8.7</Bulk>
+			<SwayFactor>1.25</SwayFactor>
+			<ShotSpread>0.07</ShotSpread>
 			<SightsEfficiency>1.85</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.40</NightVisionEfficiency_Weapon> 
-			<SwayFactor>1.51</SwayFactor>
-			<ShotSpread>0.02</ShotSpread>
-			<RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+			<NightVisionEfficiency_Weapon>0.40</NightVisionEfficiency_Weapon>
+			<RangedWeapon_Cooldown>0.55</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+			<recoilAmount>1.8</recoilAmount>
 			<warmupTime>1.45</warmupTime>
 			<range>54</range>
 			<burstShotCount>5</burstShotCount>
 			<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-			<muzzleFlashScale>8</muzzleFlashScale>
-			<recoilAmount>1.97</recoilAmount>
+			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_792x57mmMauser_FMJ</defaultProjectile>
 			<soundCast>Shot_Sturmgewehr_44</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
@@ -51,7 +50,7 @@
 		<AmmoUser>
 			<magazineSize>30</magazineSize>
 			<reloadTime>4.0</reloadTime>
-			<ammoSet>AmmoSet_792x57mmMauser</ammoSet>
+			<ammoSet>AmmoSet_792x33mmKurz_Specialized</ammoSet>
 		</AmmoUser>					
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode> 
@@ -66,32 +65,31 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_UnderTaker</defName>
 		<statBases>
-			<Mass>1.4</Mass>
-			<Bulk>4.1</Bulk>
+			<Mass>1.75</Mass>
+			<Bulk>3.65</Bulk>
+			<SwayFactor>1.05</SwayFactor>
+			<ShotSpread>0.13</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
-			<NightVisionEfficiency_Weapon>0.4</NightVisionEfficiency_Weapon>
-			<SwayFactor>1.2</SwayFactor>
-			<ShotSpread>0.07</ShotSpread>
+			<NightVisionEfficiency_Weapon>0.5</NightVisionEfficiency_Weapon>
 			<RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+			<recoilAmount>1.35</recoilAmount>
 			<warmupTime>0.7</warmupTime>
 			<range>14</range>
 			<burstShotCount>5</burstShotCount>
 			<ticksBetweenBurstShots>3</ticksBetweenBurstShots>
 			<muzzleFlashScale>9</muzzleFlashScale>
-			<recoilAmount>1.35</recoilAmount>
 			<defaultProjectile>Bullet_792x33mmKurz_FMJ</defaultProjectile>
 			<soundCast>Shot_UnderTaker</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
 			<magazineSize>15</magazineSize>
-			<reloadTime>2.6</reloadTime>
-			<ammoSet>AmmoSet_792x33mmKurz</ammoSet>
+			<reloadTime>3</reloadTime>
+			<ammoSet>AmmoSet_792x33mmKurz_Specialized</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aimedBurstShotCount>2</aimedBurstShotCount>
@@ -111,25 +109,25 @@
 			<Bulk>21.0</Bulk>
 			<SightsEfficiency>2.5</SightsEfficiency>
 			<NightVisionEfficiency_Weapon>0.65</NightVisionEfficiency_Weapon>
-			<SwayFactor>1.49</SwayFactor>
-			<ShotSpread>0.02</ShotSpread>
-			<RangedWeapon_Cooldown>0.42</RangedWeapon_Cooldown>
+			<SwayFactor>1.4</SwayFactor>
+			<ShotSpread>0.05</ShotSpread>
+			<RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>True</hasStandardCommand>
-			<ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+			<recoilAmount>2.3</recoilAmount>
 			<warmupTime>1.55</warmupTime>
-			<range>65</range>
-			<muzzleFlashScale>12</muzzleFlashScale>
-			<recoilAmount>2.14</recoilAmount>
+			<range>64</range>
+			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_20x105mmCharged</defaultProjectile>
 			<soundCast>Shot_Autocannon</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
 			<magazineSize>12</magazineSize>
-			<reloadTime>3.5</reloadTime>
+			<reloadOneAtATime>true</reloadOneAtATime>
+			<reloadTime>0.5</reloadTime>
 			<ammoSet>AmmoSet_20x105mmCharged</ammoSet>
 		</AmmoUser>					
 		<FireModes>
@@ -144,21 +142,21 @@
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_SentryTurret</defName>
 		<statBases>
+			<Bulk>14</Bulk>
+			<SwayFactor>1.05</SwayFactor>
+			<ShotSpread>0.28</ShotSpread>
 			<SightsEfficiency>1</SightsEfficiency>
-			<ShotSpread>0.23</ShotSpread>
-			<SwayFactor>2.65</SwayFactor>
-			<Bulk>6.00</Bulk>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
 		</statBases>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 			<hasStandardCommand>true</hasStandardCommand>
-			<defaultProjectile>Bullet_500SWMagnum_FMJ</defaultProjectile>
-			<range>24</range>
+			<recoilAmount>2.1</recoilAmount>
+			<range>32</range>
 			<burstShotCount>20</burstShotCount>
+			<ticksBetweenBurstShots>2</ticksBetweenBurstShots>
 			<muzzleFlashScale>9</muzzleFlashScale>
-			<recoilAmount>2.11</recoilAmount>
-			<defaultCooldownTime>2.5</defaultCooldownTime>
-			<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+			<defaultProjectile>Bullet_500SWMagnum_FMJ</defaultProjectile>
 			<soundCast>Shot_SovietSubmachineGun</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 			<linkedBodyPartsGroup>BulbTurret</linkedBodyPartsGroup>

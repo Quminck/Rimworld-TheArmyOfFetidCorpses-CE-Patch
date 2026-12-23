@@ -1,105 +1,94 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-	<Operation Class="PatchOperationReplace">
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor" or defName="Apparel_StalkerPowerArmor_Empire"]/apparel/bodyPartGroups</xpath>
+		<value>	
+			<li>Hands</li>
+			<li>Feet</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor" or defName="Apparel_StalkerPowerArmor_Empire"]/apparel/layers</xpath>
+		<value>
+			<li>Overhead</li>
+			<li>OnHead</li>
+			<li>StrappedHead</li>
+			<li>EyeCover</li>
+			<li>Middle</li>
+			<li>Backpack</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor" or defName="Apparel_StalkerPowerArmor_Empire"]/apparel</xpath>
+		<value>	
+			<renderSkipFlags>
+				<li>Head</li>
+			</renderSkipFlags>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor" or defName="Apparel_StalkerPowerArmor_Empire"]/apparel</xpath>
 		<value>
-			<apparel>
-				<bodyPartGroups>
-					<li>FullHead</li>
-					<li>Eyes</li>	
-					<li>Neck</li>									
-					<li>Torso</li>
-					<li>Shoulders</li>									
-					<li>Arms</li>
-					<li>Hands</li>
-					<li>Legs</li>
-					<li>Feet</li>								
-				</bodyPartGroups>
-				<layers>
-					<li>Middle</li>
-					<li>Shell</li>
-					<li>Overhead</li>
-					<li>OnSkin</li>
-				</layers>
-				<renderSkipFlags>
-					<li>Head</li>
-				</renderSkipFlags>
-				<defaultOutfitTags>
-					<li>Soldier</li>
-				</defaultOutfitTags>
-				<useDeflectMetalEffect>true</useDeflectMetalEffect>
-				<shellRenderedBehindHead>false</shellRenderedBehindHead>
-				<blocksAddedPartWoundGraphics>true</blocksAddedPartWoundGraphics>							
-			</apparel>
+			<immuneToToxGasExposure>true</immuneToToxGasExposure>
 		</value>
-	</Operation>	
+	</Operation>
 
 	<Operation Class="PatchOperationAddModExtension">
-		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor" or Apparel_StalkerPowerArmor_Empire]</xpath>
+		<xpath>Defs/ThingDef[@Name="StalkerArmorPowerBase"]</xpath>
 		<value>
 			<li Class="CombatExtended.PartialArmorExt">
 				<stats>
 					<li>
-						<ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+						<ArmorRating_Sharp>0.9</ArmorRating_Sharp>
 						<parts>
-							<li>Neck</li>
+							<li>Eye</li>
 							<li>Hand</li>
 						</parts>
 					</li>
 					<li>
-						<ArmorRating_Blunt>0.90</ArmorRating_Blunt>
+						<ArmorRating_Blunt>0.9</ArmorRating_Blunt>
 						<parts>
-							<li>Neck</li>
+							<li>Eye</li>
 							<li>Hand</li>
-						</parts>
-					</li>
-					<li>
-						<ArmorRating_Sharp>0.85</ArmorRating_Sharp>
-						<parts>
-							<li>Leg</li>
-						</parts>
-					</li>
-					<li>
-						<ArmorRating_Blunt>0.90</ArmorRating_Blunt>
-						<parts>
-							<li>Leg</li>
-						</parts>
-					</li>
-					<li>
-						<ArmorRating_Sharp>0.85</ArmorRating_Sharp>
-						<parts>
-							<li>Arm</li>
-						</parts>
-					</li>
-					<li>
-						<ArmorRating_Blunt>0.90</ArmorRating_Blunt>
-						<parts>
-							<li>Arm</li>
 						</parts>
 					</li>
 				</stats>
 			</li>
 		</value>
-	</Operation>				
+	</Operation>
 
-	<!-- ====================== Stalker Armor Base ====================== -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[@Name="StalkerArmorPowerBase"]/equippedStatOffsets</xpath>
+		<value>
+			<ToxicEnvironmentResistance>2.0</ToxicEnvironmentResistance>
+			<SmokeSensitivity>-2.0</SmokeSensitivity>
+		</value>
+	</Operation>
+
+
+
+	<!-- ====================== Stalker power armor ====================== -->
+
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[@Name="StalkerArmorPowerBase"]/statBases</xpath>
 		<value>
 			<statBases>
+				<Mass>135</Mass>
+				<Bulk>120</Bulk>
+				<WornBulk>25</WornBulk>
 				<MaxHitPoints>1200</MaxHitPoints>
 				<Flammability>0</Flammability>
-				<Mass>100</Mass>
-				<Bulk>120</Bulk>
 				<WorkToMake>120000</WorkToMake>
-				<MarketValue>5000</MarketValue>
 				<ArmorRating_Sharp>24</ArmorRating_Sharp>
-				<ArmorRating_Blunt>100</ArmorRating_Blunt>
-				<ArmorRating_Heat>2.0</ArmorRating_Heat>
+				<ArmorRating_Blunt>120</ArmorRating_Blunt>
+				<ArmorRating_Heat>0.5</ArmorRating_Heat>
 				<Insulation_Cold>75</Insulation_Cold>
 				<Insulation_Heat>75</Insulation_Heat>
-				<EquipDelay>14</EquipDelay>			
-				<WornBulk>10</WornBulk>	
+				<EquipDelay>14</EquipDelay>
 			</statBases>
 		</value>
 	</Operation>
@@ -108,66 +97,45 @@
 		<xpath>Defs/ThingDef[@Name="StalkerArmorPowerBase"]/equippedStatOffsets</xpath>
 		<value>
 			<CarryWeight>120</CarryWeight>
-			<CarryBulk>20</CarryBulk>
-			<ShootingAccuracyPawn>0.10</ShootingAccuracyPawn>
-			<NightVisionEfficiency>0.1</NightVisionEfficiency>
+			<CarryBulk>45</CarryBulk>
+			<AimingAccuracy>0.2</AimingAccuracy>
+			<ShootingAccuracyPawn>0.2</ShootingAccuracyPawn>
+			<NightVisionEfficiency_Apparel>0.5</NightVisionEfficiency_Apparel>
 			<ToxicEnvironmentResistance>2.0</ToxicEnvironmentResistance>
 			<PsychicSensitivity>-0.20</PsychicSensitivity>
-			<AimingAccuracy>0.10</AimingAccuracy>
 			<SmokeSensitivity>-2.0</SmokeSensitivity>
 		</value>
-	</Operation>	
-	
-		<!-- ====================== Stalker Power Armor ====================== -->
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor"]/apparel</xpath>
-		<value>
-			<wornGraphicPath>Things/Apparels/Hazmat/HazmatExosuit</wornGraphicPath>
-		</value>
-	</Operation>				
+	</Operation>
 
-		<!-- ====================== Imperial Power Armor ====================== -->
+		<!-- ====================== Imperial power rmor ====================== -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor_Empire"]/statBases</xpath>
 		<value>
 			<statBases>
-				<MaxHitPoints>2500</MaxHitPoints>
-				<Flammability>0</Flammability>
 				<Mass>120</Mass>
-				<Bulk>145</Bulk>
+				<Bulk>150</Bulk>
+				<MaxHitPoints>2500</MaxHitPoints>
 				<WorkToMake>180000</WorkToMake>
-				<MarketValue>7000</MarketValue>
 				<ArmorRating_Sharp>33</ArmorRating_Sharp>
-				<ArmorRating_Blunt>150</ArmorRating_Blunt>
-				<ArmorRating_Heat>2.0</ArmorRating_Heat>
+				<ArmorRating_Blunt>200</ArmorRating_Blunt>
+				<ArmorRating_Heat>1</ArmorRating_Heat>
 				<Insulation_Cold>75</Insulation_Cold>
 				<Insulation_Heat>75</Insulation_Heat>
-				<EquipDelay>14</EquipDelay>			
-				<WornBulk>12</WornBulk>
+				<EquipDelay>14</EquipDelay>
 			</statBases>
 		</value>
 	</Operation>
 
-	<Operation Class="PatchOperationReplace">
+	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor_Empire"]/equippedStatOffsets</xpath>
 		<value>
-			<equippedStatOffsets>
-				<CarryWeight>150</CarryWeight>
-				<CarryBulk>30</CarryBulk>
-				<ShootingAccuracyPawn>0.25</ShootingAccuracyPawn>
-				<NightVisionEfficiency>0.5</NightVisionEfficiency>
-				<ToxicEnvironmentResistance>2.0</ToxicEnvironmentResistance>
-				<PsychicSensitivity>-0.35</PsychicSensitivity>
-				<AimingAccuracy>0.25</AimingAccuracy>
-				<SmokeSensitivity>-2.0</SmokeSensitivity>
-			</equippedStatOffsets>
+			<CarryWeight>180</CarryWeight>
+			<CarryBulk>80</CarryBulk>
+			<AimingAccuracy>0.4</AimingAccuracy>
+			<ShootingAccuracyPawn>0.4</ShootingAccuracyPawn>
+			<NightVisionEfficiency_Apparel>1</NightVisionEfficiency_Apparel>
+			<PsychicSensitivity>-0.35</PsychicSensitivity>
 		</value>
 	</Operation>
-	
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="Apparel_StalkerPowerArmor_Empire"]/apparel</xpath>
-		<value>
-			<wornGraphicPath>Things/Apparels/Hazmat_Empire/HazmatExosuit_Empire</wornGraphicPath>
-		</value>
-	</Operation>
+
 </Patch>
