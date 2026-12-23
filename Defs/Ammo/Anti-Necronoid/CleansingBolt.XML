@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<ThingCategoryDef>
-		<defName>AmmoCategoryANBbolt</defName>
-		<label>Bolter shell (Cleansing)</label>
+		<defName>AmmoCategoryCleansingBolter</defName>
+		<label>Bolter shell</label>
 		<parent>AmmoAdvanced</parent>
 		<iconPath>UI/Icons/ThingCategories/CaliberRailgunPistol</iconPath>
 	</ThingCategoryDef>
@@ -10,79 +10,99 @@
 		<!-- ==================== AmmoSet ========================== -->
 	
 	<CombatExtended.AmmoSetDef>
-		<defName>AmmoSetANBbolt</defName>
+		<defName>AmmoSet_CleansingBolter</defName>
 		<label>Bolter shell (Cleansing)</label>
 		<ammoTypes>
-		<AmmoANBbolt>BulletANBbolt</AmmoANBbolt>   
+			<Ammo_BoltANB_Sabot>Bullet_BoltANB_Sabot</Ammo_BoltANB_Sabot> 
+			<Ammo_BoltANB_Cleansing>Bullet_BoltANB_Cleansing</Ammo_BoltANB_Cleansing>   
 		</ammoTypes>
 	</CombatExtended.AmmoSetDef>
 	
-		<!-- ==================== Ammo ========================== -->
-
-	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerSmallAmmoBase">
-		<defName>AmmoANBbolt</defName> 
-		<label>Bolter shell (Cleansing)</label>
-		<description>An experimental cleansing sabot shell designed for bolt carbines. This high-velocity round can penetrate heavy armor. Its cleansing element deals increased damage to Necronoids.</description>
+		<!-- ==================== Ammo ========================== -->	
+		
+	<ThingDef Class="CombatExtended.AmmoDef" Name="taofcCE_CleansingBolterBase" ParentName="SpacerAmmoBase" Abstract="True">
+		<description>Fin-stabilized tungsten carbide penetrator with discarding sabot, designed for railgun bolter carbines.</description>
 		<statBases>
-			<Mass>0.1</Mass>
-			<Bulk>0.08</Bulk>
-		</statBases>		
+			<Mass>0.009</Mass>
+			<Bulk>0.01</Bulk>
+		</statBases>
 		<tradeTags>
 			<li>CE_AutoEnableTrade</li>
 			<li>CE_AutoEnableCrafting_FabricationBench</li>
 		</tradeTags>
 		<thingCategories>
-			<li>AmmoCategoryANBbolt</li>
+			<li>AmmoCategoryCleansingBolter</li>
 		</thingCategories>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="taofcCE_CleansingBolterBase">
+		<defName>Ammo_BoltANB_Sabot</defName> 
+		<label>Bolter shell (Sabot)</label>
 		<graphicData>
 			<texPath>Things/Ammo/Charged/MediumMech</texPath>
 			<graphicClass>Verse.Graphic_StackCount</graphicClass>
 		</graphicData>
 		<ammoClass>RailgunSabot</ammoClass>
 	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="taofcCE_CleansingBolterBase">
+		<defName>Ammo_BoltANB_Cleansing</defName> 
+		<label>Bolter shell (Cleansing)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Charged/MediumMech</texPath>
+			<graphicClass>Verse.Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>CleansingRound</ammoClass>
+	</ThingDef>
 		
 		<!-- =================== Projectiles ===================-->
 
-	<ThingDef ParentName="BaseBulletCE">
-		<defName>BulletANBbolt</defName>  
-		<label>Cleansing bolt</label>
-			<graphicData>
+	<ThingDef ParentName="BaseBulletCE" Name="taofcCE_BaseCleansingBolterBullet">
+		<defName>Bullet_BoltANB_Sabot</defName>
+		<label>Sabot bolt</label>
+		<graphicData>
 			<texPath>Things/Misc/Bullets/Projectile_Bolter</texPath>
-			<graphicClass>Verse.Graphic_Single</graphicClass>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
 		</graphicData>	
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
-			<damageDef>Cleansing</damageDef> 
-			<damageAmountBase>21</damageAmountBase>
-			<armorPenetrationBlunt>240</armorPenetrationBlunt>
-			<armorPenetrationSharp>20</armorPenetrationSharp>
+			<damageDef>Bullet</damageDef> 
+			<damageAmountBase>25</damageAmountBase>
+			<armorPenetrationSharp>24</armorPenetrationSharp>
+			<armorPenetrationBlunt>167</armorPenetrationBlunt>
 			<speed>250</speed>
 			<dropsCasings>false</dropsCasings>
 		</projectile>
 	</ThingDef>
 
+	<ThingDef ParentName="taofcCE_BaseCleansingBolterBullet">
+		<defName>Bullet_BoltANB_Cleansing</defName>  
+		<label>Cleansing bolt</label>	
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Cleansing</damageDef> 
+			<damageAmountBase>21</damageAmountBase>
+			<armorPenetrationSharp>20</armorPenetrationSharp>
+			<armorPenetrationBlunt>154</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
 		<!-- =================== Recipes ===================-->
-	<RecipeDef ParentName="ChargeAmmoRecipeBase">
-		<defName>MakeAmmoANBbolt</defName>
-		<label>make bolter shell (Cleansing) x500</label>
-		<description>Craft 500 bolter shells (Cleansing).</description>
-		<jobString>Making bolter shells (Cleansing)</jobString>
-		<researchPrerequisite>CleansingWeapons</researchPrerequisite>
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_BoltANB_Sabot</defName>
+		<label>make bolter shell (Sabot) x500</label>
+		<description>Craft 500 bolter shells (Sabot).</description>
+		<jobString>Making bolter shells (Sabot)</jobString>
+		<researchPrerequisites>
+			<li>CleansingWeapons</li>
+		</researchPrerequisites>	
 		<ingredients>
-			<li>
-				<filter>
-					<thingDefs>
-						<li>Neutroamine</li>
-					</thingDefs>
-				</filter>
-				<count>4</count>
-			</li>
 			<li>
 				<filter>
 					<thingDefs>
 						<li>Plasteel</li>
 					</thingDefs>
 				</filter>
-				<count>6</count>
+				<count>2</count>
 			</li>
 			<li>
 				<filter>
@@ -90,7 +110,56 @@
 						<li>Uranium</li>
 					</thingDefs>
 				</filter>
-				<count>8</count>
+				<count>4</count>
+			</li>			
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Uranium</li>
+		</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_BoltANB_Sabot>500</Ammo_BoltANB_Sabot>
+		</products>
+		<skillRequirements>
+			<Crafting>4</Crafting>
+		</skillRequirements>
+		<workAmount>1200</workAmount>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_BoltANB_Cleansing</defName>
+		<label>make bolter shell (Cleansing) x500</label>
+		<description>Craft 500 bolter shells (Cleansing).</description>
+		<jobString>Making bolter shells (Cleansing)</jobString>
+		<researchPrerequisites>
+			<li>CleansingWeapons</li>
+		</researchPrerequisites>	
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>4</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Neutroamine</li>
+					</thingDefs>
+				</filter>
+				<count>4</count>
 			</li>
 			<li>
 				<filter>
@@ -110,8 +179,11 @@
 		</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<AmmoANBbolt>500</AmmoANBbolt>
+			<Ammo_BoltANB_Cleansing>500</Ammo_BoltANB_Cleansing>
 		</products>
-		<workAmount>7500</workAmount>
+		<skillRequirements>
+			<Crafting>8</Crafting>
+		</skillRequirements>
+		<workAmount>6000</workAmount>
 	</RecipeDef>
 </Defs>
