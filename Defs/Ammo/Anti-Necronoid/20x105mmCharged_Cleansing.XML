@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_20x105mmCharged_Cleansing</defName>
+		<label>20x105mm Charged</label>
+		<ammoTypes>
+			<Ammo_20x105mmCharged>Bullet_20x105mmCharged</Ammo_20x105mmCharged>
+			<Ammo_20x105mmCharged_AP>Bullet_20x105mmCharged_AP</Ammo_20x105mmCharged_AP>
+			<Ammo_20x105mmCharged_Ion>Bullet_20x105mmCharged_Ion</Ammo_20x105mmCharged_Ion>
+			<Ammo_20x105mmCharged_Cleansing>Bullet_20x105mmCharged_Cleansing</Ammo_20x105mmCharged_Cleansing>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedHeavy</similarTo>
+	</CombatExtended.AmmoSetDef>
+	
+	<!-- ========================== Ammo ========================== -->
+				
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="20x105mmChargedBase">
+		<defName>Ammo_20x105mmCharged_Cleansing</defName>                                   
+		<label>20x105mm Charged (Cleansing)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Charged/LargeCleansing</texPath>
+			<graphicClass>Verse.Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.13</Mass>
+			<Bulk>0.14</Bulk>
+		</statBases>
+		<ammoClass>CleansingRound</ammoClass>
+		<cookOffProjectile>Bullet_20x105mmCharged_Cleansing</cookOffProjectile>               
+	</ThingDef>
+	
+	<!-- ========================== Projectiles ========================== -->
+			
+	<ThingDef ParentName="Base20x105mmChargedBullet">
+		<defName>Bullet_20x105mmCharged_Cleansing</defName>                               
+		<label>20x105mm Charged Cleansing bullet</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Bolter</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<drawSize>(1.5, 3)</drawSize>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Cleansing</damageDef> 
+			<damageAmountBase>74</damageAmountBase>
+			<armorPenetrationSharp>60</armorPenetrationSharp>
+			<armorPenetrationBlunt>1210</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef> 
+
+	<!-- ========================== Recipes ========================== -->
+			
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_20x105mmCharged_Cleansing</defName>
+		<label>make 20x105mm Charged (Cleansing) cartridge x100</label>
+		<description>Craft 100 20x105mm Charged (Cleansing) cartridges.</description>
+		<jobString>Making 20x105mm Charged (Cleansing) cartridges</jobString>
+		<researchPrerequisites>
+			<li>CleansingWeaponsEmpire</li>
+		</researchPrerequisites>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Neutroamine</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentIndustrial</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>6</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+		<thingDefs>
+			<li>Plasteel</li>
+			<li>Neutroamine</li>
+			<li>ComponentIndustrial</li>
+			<li>Steel</li>
+		</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_20x105mmCharged_Cleansing>100</Ammo_20x105mmCharged_Cleansing>
+		</products>
+		<workAmount>27000</workAmount>
+	</RecipeDef>
+	
+</Defs>
+	

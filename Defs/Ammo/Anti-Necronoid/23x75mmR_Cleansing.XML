@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_23x75mmR_Cleansing</defName>
+		<label>23x75mmR</label>
+		<ammoTypes>
+			<Ammo_23x75mmR_Buck>Bullet_23x75mmR_Buck</Ammo_23x75mmR_Buck>
+			<Ammo_23x75mmR_Slug>Bullet_23x75mmR_Slug</Ammo_23x75mmR_Slug>
+			<Ammo_23x75mmR_Beanbag>Bullet_23x75mmR_Beanbag</Ammo_23x75mmR_Beanbag>
+			<Ammo_23x75mmR_ElectroSlug>Bullet_23x75mmR_ElectroSlug</Ammo_23x75mmR_ElectroSlug>
+			<Ammo_23x75mmR_CleansingBuck>Bullet_23x75mmR_CleansingBuck</Ammo_23x75mmR_CleansingBuck>
+			<Ammo_23x75mmR_CleansingSlug>Bullet_23x75mmR_CleansingSlug</Ammo_23x75mmR_CleansingSlug>
+		</ammoTypes>
+		<similarTo>AmmoSet_Shotgun</similarTo>
+	</CombatExtended.AmmoSetDef>
+  
+			<!-- ===================  Ammo ===================-->
+			   
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="23x75mmRBase">
+		<defName>Ammo_23x75mmR_CleansingBuck</defName>                                   
+		<label>23x75mmR shell (Buck-CL)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Shotgun/Buck_Cleansing</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>CleansingBuckshot</ammoClass>
+		<cookOffProjectile>Bullet_23x75mmR_CleansingBuck</cookOffProjectile> 
+	</ThingDef>
+	
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="23x75mmRBase">
+		<defName>Ammo_23x75mmR_CleansingSlug</defName>                                   
+		<label>23x75mmR shell (Slug-CL)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Shotgun/Slug_Cleansing</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>CleansingSlug</ammoClass>
+		<cookOffProjectile>Bullet_23x75mmR_CleansingSlug</cookOffProjectile> 
+	</ThingDef>	
+	
+			<!-- ================== Projectiles ================== -->
+			
+	<ThingDef ParentName="Base23x75mmRBullet">
+		<defName>Bullet_23x75mmR_CleansingBuck</defName>                  
+		<label>Cleansing buckshot pellet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Shotgun_Pellet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>		
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>CleansingGreater</damageDef>
+			<damageAmountBase>8</damageAmountBase>
+			<pelletCount>14</pelletCount>
+			<armorPenetrationSharp>5.25</armorPenetrationSharp>
+			<armorPenetrationBlunt>8.1</armorPenetrationBlunt>
+			<spreadMult>7.9</spreadMult>
+			<shieldDamageMultiplier>0.33</shieldDamageMultiplier>
+		</projectile>
+	</ThingDef>  
+	
+	<ThingDef ParentName="Base23x75mmRBullet">
+		<defName>Bullet_23x75mmR_CleansingSlug</defName>                  
+		<label>Cleansing shotgun slug</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Bolter_Shotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Cleansing</damageDef>
+			<damageAmountBase>30</damageAmountBase>
+			<armorPenetrationSharp>8.0</armorPenetrationSharp>
+			<armorPenetrationBlunt>162.5</armorPenetrationBlunt>
+			<effectiveRangeMultiplier>1.5</effectiveRangeMultiplier>
+			<recoilMultiplier>1.33</recoilMultiplier>
+		</projectile>
+	</ThingDef>  	
+	
+			<!-- ==================== Recipes ========================== -->	
+			
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_23x75mmR_CleansingBuck</defName>
+		<label>make 23x75mmR (Buck-CL) shell x200</label>
+		<description>Craft 200 23x75mmR (Buck-CL).</description>
+		<jobString>Making 23x75mmR (Buck-CL)</jobString>
+		<researchPrerequisites>
+			<li>CleansingWeapons</li>
+		</researchPrerequisites>	
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Neutroamine</li>
+					</thingDefs>
+				</filter>
+				<count>12</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>Neutroamine</li>
+		</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_23x75mmR_CleansingBuck>200</Ammo_23x75mmR_CleansingBuck>
+		</products>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+		</skillRequirements>
+		<workAmount>4500</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_23x75mmR_CleansingSlug</defName>
+		<label>make 23x75mmR (Slug-CL) shell x200</label>
+		<description>Craft 200 23x75mmR (Slug-CL).</description>
+		<jobString>Making 23x75mmR (Slug-CL)</jobString>
+		<researchPrerequisite>CleansingWeapons</researchPrerequisite>	
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>54</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Neutroamine</li>
+					</thingDefs>
+				</filter>
+				<count>12</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+		<thingDefs>
+			<li>Steel</li>
+			<li>Neutroamine</li>
+		</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_23x75mmR_CleansingSlug>200</Ammo_23x75mmR_CleansingSlug>
+		</products>
+		<skillRequirements>
+			<Crafting>5</Crafting>
+		</skillRequirements>
+		<workAmount>4500</workAmount>
+	</RecipeDef>	
+	
+</Defs>
+	

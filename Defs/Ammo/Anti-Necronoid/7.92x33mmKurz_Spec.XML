@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ========================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_792x33mmKurz_Specialized</defName>
+		<label>7.92x33mm Kurz</label>
+		<ammoTypes>
+			<Ammo_792x33mmKurz_FMJ>Bullet_792x33mmKurz_FMJ</Ammo_792x33mmKurz_FMJ>
+			<Ammo_792x33mmKurz_AP>Bullet_792x33mmKurz_AP</Ammo_792x33mmKurz_AP>
+			<Ammo_792x33mmKurz_HP>Bullet_792x33mmKurz_HP</Ammo_792x33mmKurz_HP>
+			<Ammo_792x33mmKurz_Incendiary>Bullet_792x33mmKurz_Incendiary</Ammo_792x33mmKurz_Incendiary>
+			<Ammo_792x33mmKurz_HE>Bullet_792x33mmKurz_HE</Ammo_792x33mmKurz_HE>
+			<Ammo_792x33mmKurz_Sabot>Bullet_792x33mmKurz_Sabot</Ammo_792x33mmKurz_Sabot>
+			<Ammo_792x33mmKurz_APIS>Bullet_792x33mmKurz_APIS</Ammo_792x33mmKurz_APIS>
+		</ammoTypes>
+		<similarTo>AmmoSet_RifleIntermediate</similarTo>
+	</CombatExtended.AmmoSetDef>	
+
+	<!-- ========================== Ammo ========================== -->
+		
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="792x33mmKurzBase">
+		<defName>Ammo_792x33mmKurz_APIS</defName>
+		<label>7.92x33mm Kurz (AP-I-S)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Rifle/Incendiary</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.02</Mass>
+		</statBases>
+		<ammoClass>IncendiarySpecial</ammoClass>
+		<cookOffProjectile>Bullet_792x33mmKurz_APIS</cookOffProjectile>
+	</ThingDef>
+		
+	<!-- ========================== Projectiles ========================== -->
+			
+	<ThingDef ParentName="Base792x33mmKurzBullet">
+		<defName>Bullet_792x33mmKurz_APIS</defName>
+		<label>7.92x33mm Kurz (AP-I-S) bullet</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Bullet_Incendiary</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>9</damageAmountBase>
+			<armorPenetrationSharp>10</armorPenetrationSharp>
+			<armorPenetrationBlunt>37.54</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Flame</def>
+					<amount>11</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+	
+	<!-- ========================== Recipes ========================== -->
+			
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
+		<defName>MakeAmmo_792x33mmKurz_APIS</defName>
+		<label>make 7.92x33mm Kurz (AP-I-S) cartridge x500</label>
+		<description>Craft 500 7.92x33mm Kurz (AP-I-S) cartridges.</description>
+		<jobString>Making 7.92x33mm Kurz (AP-I-S) cartridges</jobString>
+		<researchPrerequisites>
+			<li>IncendiaryWeapons</li>
+		</researchPrerequisites>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Prometheum</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_792x33mmKurz_APIS>500</Ammo_792x33mmKurz_APIS>
+		</products>
+		<workAmount>3300</workAmount>
+	</RecipeDef>
+	
+</Defs>
+	

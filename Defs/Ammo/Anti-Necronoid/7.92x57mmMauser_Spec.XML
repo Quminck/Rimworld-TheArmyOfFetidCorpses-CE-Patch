@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ========================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_792x57mmMauser_Specialized</defName>
+		<label>7.92x57mm Mauser</label>
+		<ammoTypes>
+			<Ammo_792x57mmMauser_FMJ>Bullet_792x57mmMauser_FMJ</Ammo_792x57mmMauser_FMJ>
+			<Ammo_792x57mmMauser_AP>Bullet_792x57mmMauser_AP</Ammo_792x57mmMauser_AP>
+			<Ammo_792x57mmMauser_HP>Bullet_792x57mmMauser_HP</Ammo_792x57mmMauser_HP>
+			<Ammo_792x57mmMauser_Incendiary>Bullet_792x57mmMauser_Incendiary</Ammo_792x57mmMauser_Incendiary>
+			<Ammo_792x57mmMauser_HE>Bullet_792x57mmMauser_HE</Ammo_792x57mmMauser_HE>
+			<Ammo_792x57mmMauser_Sabot>Bullet_792x57mmMauser_Sabot</Ammo_792x57mmMauser_Sabot>
+			<Ammo_792x57mmMauser_APIS>Bullet_792x57mmMauser_APIS</Ammo_792x57mmMauser_APIS>
+		</ammoTypes>
+		<similarTo>AmmoSet_Rifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+	
+	 <!-- ========================== Ammo ========================== -->
+			 
+		<ThingDef Class="CombatExtended.AmmoDef" ParentName="792x57mmMauserBase">
+			<defName>Ammo_792x57mmMauser_APIS</defName>
+			<label>7.92x57mm Mauser (AP-I-S)</label>
+			<graphicData>
+				<texPath>Things/Ammo/Rifle/Clip/Incendiary</texPath>
+				<graphicClass>Graphic_StackCount</graphicClass>
+			</graphicData>
+			<statBases>
+				<Mass>0.028</Mass>
+				<Bulk>0.03</Bulk>
+			</statBases>
+			<ammoClass>IncendiarySpecial</ammoClass>
+			<cookOffProjectile>Bullet_792x57mmMauser_APIS</cookOffProjectile>
+		</ThingDef>
+		
+	<!-- ========================== Projectiles ========================== -->
+			
+	<ThingDef ParentName="Base792x57mmMauserBullet">
+		<defName>Bullet_792x57mmMauser_APIS</defName>
+		<label>7.92x57mm Mauser (AP-I-S) bullet</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Bullet_Incendiary</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>12</damageAmountBase>
+			<armorPenetrationSharp>15</armorPenetrationSharp>
+			<armorPenetrationBlunt>78.68</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Flame</def>
+					<amount>13</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+	
+	<!-- ========================== Recipes ========================== -->
+			
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
+		<defName>MakeAmmo_792x57mmMauser_APIS</defName>
+		<label>make 7.92x57mm Mauser (AP-I-S) cartridge x500</label>
+		<description>Craft 500 7.92x57mm Mauser (AP-I-S) cartridges.</description>
+		<jobString>Making 7.92x57mm Mauser (AP-I-S) cartridges</jobString>
+		<researchPrerequisites>
+			<li>IncendiaryWeapons</li>
+		</researchPrerequisites>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>30</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>12</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Prometheum</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_792x57mmMauser_APIS>500</Ammo_792x57mmMauser_APIS>
+		</products>
+		<workAmount>4800</workAmount>
+	</RecipeDef>
+	
+</Defs>
+	

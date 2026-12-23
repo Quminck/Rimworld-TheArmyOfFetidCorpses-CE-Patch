@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ========================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_20x138mmB_Specialized</defName>
+		<label>20x138mmB</label>
+		<ammoTypes>
+			<Ammo_20x138mmB_AP>Bullet_20x138mmB_AP</Ammo_20x138mmB_AP>
+			<Ammo_20x138mmB_Incendiary>Bullet_20x138mmB_Incendiary</Ammo_20x138mmB_Incendiary>
+			<Ammo_20x138mmB_HE>Bullet_20x138mmB_HE</Ammo_20x138mmB_HE>
+			<Ammo_20x138mmB_Sabot>Bullet_20x138mmB_Sabot</Ammo_20x138mmB_Sabot>
+			<Ammo_20x138mmB_APIS>Bullet_20x138mmB_APIS</Ammo_20x138mmB_APIS>
+		</ammoTypes>
+		<similarTo>AmmoSet_Autocannon</similarTo>
+	</CombatExtended.AmmoSetDef>
+	
+	<!-- ==========================  Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo20x138mmBBase">
+		<defName>Ammo_20x138mmB_APIS</defName>
+		<label>20x138mmB (AP-I-S)</label>
+		<graphicData>
+			<texPath>Things/Ammo/HighCaliber/Incendiary</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<Mass>0.047</Mass>
+			<Bulk>0.05</Bulk>
+		</statBases>
+		<ammoClass>IncendiarySpecial</ammoClass>
+		<cookOffProjectile>Bullet_20x138mmB_APIS</cookOffProjectile>
+	</ThingDef>
+	
+	<!-- ========================== Projectiles ========================== -->
+			
+	<ThingDef ParentName="Base20x138mmBBullet">
+		<defName>Bullet_20x138mmB_APIS</defName>
+		<label>20x138mmB (AP-I-S) bullet</label>
+		<graphicData>
+			<texPath>Things/Misc/Bullets/Projectile_Bullet_Incendiary</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+			<drawSize>(1.5, 3)</drawSize>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>39</damageAmountBase>
+			<armorPenetrationBlunt>972</armorPenetrationBlunt>
+			<armorPenetrationSharp>34</armorPenetrationSharp>
+			<secondaryDamage>
+				<li>
+					<def>Flame</def>
+					<amount>57</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+	
+	<!-- ========================== Recipes ========================== -->	
+			
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
+		<defName>MakeAmmo_20x138mmB_APIS</defName>
+		<label>make 20x138mmB (AP-I-S) cartridge x200</label>
+		<description>Craft 200 20x138mmB (AP-I-S) cartridges.</description>
+		<jobString>Making 20x138mmB (AP-I-S) cartridges</jobString>
+		<researchPrerequisites>
+			<li>IncendiaryWeapons</li>
+		</researchPrerequisites>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>120</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>48</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Prometheum</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_20x138mmB_APIS>200</Ammo_20x138mmB_APIS>
+		</products>
+		<workAmount>18000</workAmount>
+	</RecipeDef>
+  
+</Defs>
+	
