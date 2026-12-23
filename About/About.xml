@@ -1,19 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>The Army Of Fetid Corpses CE compatibility patch</name>
+	<name>The Army Of Fetid Corpses CE patch</name>
 	<author>Quminck</author>
 	<packageId>quminck.TAOFCpatchCE</packageId>
 	<supportedVersions>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
-	<modVersion>1.4.0</modVersion>
+	<modVersion>1.7-v1</modVersion>
 	<description>
 CE compatibility patch for The Army Of Fetid Corpses mod
 
 Original mod was made by BlackMarket420
 https://steamcommunity.com/workshop/filedetails/?id=3046752480
 
-Continued to 1.6 by Zaljerem 
+Continued to 1.6 and 1.7 by Zaljerem 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3597124120
 
 Combat Extended by CETeam
