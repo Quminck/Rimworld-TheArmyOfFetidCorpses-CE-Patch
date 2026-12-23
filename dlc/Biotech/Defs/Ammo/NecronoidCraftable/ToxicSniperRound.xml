@@ -58,7 +58,7 @@
 		<!-- =================== Recipes ===================-->
 				
 	<RecipeDef ParentName="ChargeAmmoRecipeBase">
-		<defName>MakeAmmo_Sniper_Bone_Craftable</defName>
+		<defName>MakeAmmo_ToxicSniper</defName>
 		<label>make toxic spike x500</label>
 		<description>Craft 500 toxic spikes.</description>
 		<jobString>Making toxic spikes</jobString>

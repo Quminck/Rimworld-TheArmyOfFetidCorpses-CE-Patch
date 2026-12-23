@@ -206,14 +206,14 @@
 			<warmupTime>1.7</warmupTime>
 			<range>68</range>
 			<muzzleFlashScale>9</muzzleFlashScale>
-			<defaultProjectile>Bullet_Sniper_Bone_Craftable</defaultProjectile>
+			<defaultProjectile>Bullet_ToxicSniper</defaultProjectile>
 			<soundCast>Shot_Necronoid_Pistol</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
 		</Properties>
 		<AmmoUser>
 			<magazineSize>10</magazineSize>
 			<reloadTime>4</reloadTime>
-			<ammoSet>AmmoSet_Sniper_Bone_Craftable</ammoSet>
+			<ammoSet>AmmoSet_ToxicSniper</ammoSet>
 		</AmmoUser>
 		<FireModes>
 			<aiAimMode>AimedShot</aiAimMode> 
