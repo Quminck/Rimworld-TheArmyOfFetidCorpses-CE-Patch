@@ -4,17 +4,17 @@
 		<!-- ==================== AmmoSet ========================== -->
 	
 	<CombatExtended.AmmoSetDef>
-		<defName>AmmoSetHVFuel</defName> 
+		<defName>AmmoSet_HellfireGel</defName> 
 		<label>Hellfire gel</label>
 		<ammoTypes>
-			<AmmoHVFuel>BulletHVFuel</AmmoHVFuel>    
+			<Ammo_HellfireGel>Bullet_HellfireGel</Ammo_HellfireGel>    
 		</ammoTypes>
 	</CombatExtended.AmmoSetDef>
   
 		<!-- ==================== Ammo ========================== -->
 
 	<ThingDef Class="CombatExtended.AmmoDef" ParentName="FlamethrowerBase">
-		<defName>AmmoHVFuel</defName>                                 
+		<defName>Ammo_HellfireGel</defName>                                 
 		<label>Hellfire gel</label>
 		<graphicData>
 			<texPath>Things/Ammo/FuelTank/Incendiary</texPath>
@@ -26,13 +26,13 @@
 			<Bulk>0.1</Bulk>
 		</statBases>
 		<ammoClass>PrometheumSpecial</ammoClass>
-		<cookOffProjectile>BulletHVFuel</cookOffProjectile>              
+		<cookOffProjectile>Bullet_HellfireGel</cookOffProjectile>              
 	</ThingDef>
 	
 		<!-- ================== Projectiles ================== -->
 					
 	<ThingDef ParentName="BaseFlamethrowerBullet">
-		<defName>BulletHVFuel</defName>
+		<defName>Bullet_HellfireGel</defName>
 		<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>		
 		<label>Hell fire</label>
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
@@ -73,7 +73,7 @@
 		<!-- ==================== Recipes ========================== -->
 	
 	<RecipeDef ParentName="LauncherAmmoRecipeBase">
-		<defName>MakeAmmoHVFuel</defName>
+		<defName>MakeAmmo_HellfireGel</defName>
 		<label>make hellfire gel x100</label>
 		<description>Craft 100 units of hellfire gel.</description>
 		<jobString>Making hellfire gel</jobString>
@@ -103,7 +103,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<AmmoHVFuel>100</AmmoHVFuel>
+			<Ammo_HellfireGel>100</Ammo_HellfireGel>
 		</products>
 		<workAmount>12000</workAmount>
 	</RecipeDef>

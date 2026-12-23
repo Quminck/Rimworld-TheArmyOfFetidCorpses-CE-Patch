@@ -2,7 +2,7 @@
 <Defs>
 				<!-- =================== Projectiles ===================-->
   
-	<ThingDef Name="InfectedBulletBase" ParentName="BaseBulletCE" Abstract="True">
+	<ThingDef Name="taofcCE_InfectedBulletBase" ParentName="BaseBulletCE" Abstract="True">
 		<graphicData>
 			<texPath>Things/Misc/Bullets/Projectile_Infected</texPath>
 			<graphicClass>Verse.Graphic_Single</graphicClass>
@@ -15,8 +15,8 @@
 	
 			<!-- ==================== Assault bullet ====================  -->
   
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_Rifle</defName>
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedRifle</defName>
 		<label>Infected bullet</label>
 		<graphicData>
 			<drawSize>(1.0, 1.0)</drawSize> 	
@@ -38,8 +38,8 @@
 	
 			<!-- ==================== Shotgun shell ====================  -->>
 	
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_Shotgun</defName>
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedShotgun</defName>
 		<label>Infected fragments</label>
 		<graphicData>
 			<drawSize>(0.45, 0.95)</drawSize>
@@ -63,8 +63,8 @@
 	
 			<!-- ==================== Sniper bullet ====================  -->
 	
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_Sniper</defName>                               
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedSniper</defName>                               
 		<label>Infected spike</label>
 		<graphicData>
 			<drawSize>(0.9, 1.3)</drawSize>
@@ -86,8 +86,8 @@
 	
 			<!-- ==================== Plague bile ====================  -->
 	
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_Plague</defName>                            
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedPlague</defName>                            
 		<label>Plague bile</label>
 		<graphicData>
 			<drawSize>(1.0, 1.0)</drawSize>
@@ -112,8 +112,8 @@
   
   			<!-- ==================== Auto cannon bullet ====================  -->
 	
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_AutoCannon</defName>
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedAutoCannon</defName>
 		<label>Infected spike</label>
 		<graphicData>
 			<drawSize>(1.95, 2.25)</drawSize>
@@ -136,8 +136,8 @@
 	
 	  			<!-- ==================== Turret bullet ====================  -->
 	
-	<ThingDef ParentName="InfectedBulletBase">
-		<defName>Bullet_Bone_Turret</defName>
+	<ThingDef ParentName="taofcCE_InfectedBulletBase">
+		<defName>Bullet_InfectedTurret</defName>
 		<label>Infected round</label>
 		<graphicData>
 			<drawSize>(1.0, 1.0)</drawSize>

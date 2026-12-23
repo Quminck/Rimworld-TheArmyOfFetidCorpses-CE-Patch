@@ -4,19 +4,19 @@
 		<!-- ==================== AmmoSet ========================== -->
 	
 	<CombatExtended.AmmoSetDef>
-		<defName>AmmoSet_Sniper_Bone_Craftable</defName>   
+		<defName>AmmoSet_ToxicSniper</defName>   
 		<label>Toxic sniper round</label>
 		<ammoTypes>
-			<Ammo_Sniper_Bone_Craftable>Bullet_Sniper_Bone_Craftable</Ammo_Sniper_Bone_Craftable>
+			<Ammo_ToxicSniper>Bullet_ToxicSniper</Ammo_ToxicSniper>
 		</ammoTypes>
 	</CombatExtended.AmmoSetDef>
 	
 		<!-- ==================== Ammo ========================== -->
 		
 	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
-		<defName>Ammo_Sniper_Bone_Craftable</defName>                                
+		<defName>Ammo_ToxicSniper</defName>                                
 		<label>Toxic sniper round</label>
-		<description>A specialized rifle round containing a highly concentrated toxic compound, designed for long-range use.</description>
+		<description>A makeshift sniper rifle round containing a highly toxic compound. Safe from the infection, but extremely toxic to living organisms.</description>
 		<statBases>
 			<Mass>0.03</Mass>
 			<Bulk>0.03</Bulk>
@@ -38,7 +38,7 @@
 		<!-- =================== Projectiles ===================-->
 			
 	<ThingDef ParentName="BaseBulletCE">
-		<defName>Bullet_Sniper_Bone_Craftable</defName>                              
+		<defName>Bullet_ToxicSniper</defName>                              
 		<label>toxic bullet</label>
 		<graphicData>
 			<texPath>Things/Misc/Bullets/Projectile_Infected</texPath>
@@ -59,8 +59,8 @@
 				
 	<RecipeDef ParentName="ChargeAmmoRecipeBase">
 		<defName>MakeAmmo_Sniper_Bone_Craftable</defName>
-		<label>make toxic spike x100</label>
-		<description>Craft 100 toxic spikes.</description>
+		<label>make toxic spike x500</label>
+		<description>Craft 500 toxic spikes.</description>
 		<jobString>Making toxic spikes</jobString>
 		<researchPrerequisite>NecroWeapons</researchPrerequisite>
 		<ingredients>
@@ -106,7 +106,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Ammo_Sniper_Bone_Craftable>100</Ammo_Sniper_Bone_Craftable>
+			<Ammo_ToxicSniper>500</Ammo_ToxicSniper>
 		</products>
 		<workAmount>9000</workAmount>
 	</RecipeDef>

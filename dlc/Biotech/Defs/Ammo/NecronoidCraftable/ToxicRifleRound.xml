@@ -4,17 +4,17 @@
 		<!-- ==================== AmmoSet ========================== -->
   
 	<CombatExtended.AmmoSetDef>
-		<defName>AmmoSet_Rifle_Bone_Craftable</defName> 
+		<defName>AmmoSet_ToxicRifle</defName> 
 		<label>Toxic assault round</label>
 		<ammoTypes>
-			<Ammo_Rifle_Bone_Craftable>Bullet_Rifle_Bone_Craftable</Ammo_Rifle_Bone_Craftable>	
+			<Ammo_ToxicRifle>Bullet_ToxicRifle</Ammo_ToxicRifle>	
 		</ammoTypes>
 	</CombatExtended.AmmoSetDef>
 					
 		<!-- ==================== Ammo ========================== -->
  
 	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
-		<defName>Ammo_Rifle_Bone_Craftable</defName>                                
+		<defName>Ammo_ToxicRifle</defName>                                
 		<label>Toxic rifle round</label>
 		<description>A makeshift rifle round containing a highly toxic compound. Safe from the infection, but extremely toxic to living organisms.</description>
 		<statBases>
@@ -38,7 +38,7 @@
 		<!-- =================== Projectiles ===================-->
 	
 	<ThingDef ParentName="BaseBulletCE">
-		<defName>Bullet_Rifle_Bone_Craftable</defName>                              
+		<defName>Bullet_ToxicRifle</defName>                              
 		<label>toxic bullet</label>
 		<graphicData>
 			<texPath>Things/Misc/Bullets/Projectile_Infected</texPath>
@@ -58,9 +58,9 @@
 		<!-- =================== Recipes ===================-->
 				
 	<RecipeDef ParentName="ChargeAmmoRecipeBase">
-		<defName>MakeAmmo_Rifle_Bone_Craftable</defName>
-		<label>make toxic round x150</label>
-		<description>Craft 150 toxic rounds.</description>
+		<defName>MakeAmmo_ToxicRifle</defName>
+		<label>make toxic round x500</label>
+		<description>Craft 500 toxic rounds.</description>
 		<jobString>Making toxic rounds</jobString>
 		<researchPrerequisite>NecroWeapons</researchPrerequisite>
 		<ingredients>
@@ -106,7 +106,7 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<Ammo_Rifle_Bone_Craftable>150</Ammo_Rifle_Bone_Craftable>
+			<Ammo_ToxicRifle>500</Ammo_ToxicRifle>
 		</products>
 		<workAmount>7200</workAmount>
 	</RecipeDef>
