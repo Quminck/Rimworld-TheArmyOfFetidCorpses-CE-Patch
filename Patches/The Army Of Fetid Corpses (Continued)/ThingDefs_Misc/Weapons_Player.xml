@@ -200,7 +200,7 @@
 			<range>58</range>
 			<burstShotCount>20</burstShotCount>
 			<ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-			<muzzleFlashScale>9</muzzleFlashScale>
+			<muzzleFlashScale>12</muzzleFlashScale>
 			<defaultProjectile>Bullet_792x57mmMauser_FMJ</defaultProjectile>
 			<soundCast>Shot_MG42</soundCast>
 			<soundCastTail>GunTail_Medium</soundCastTail>
@@ -263,7 +263,7 @@
 			<warmupTime>3.75</warmupTime>
 			<range>82</range>
 			<burstShotCount>1</burstShotCount>
-			<muzzleFlashScale>16</muzzleFlashScale>
+			<muzzleFlashScale>18</muzzleFlashScale>
 			<defaultProjectile>Bullet_20x138mmB_AP</defaultProjectile>
 			<soundCast>Shot_Lahti</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
@@ -310,7 +310,7 @@
 			<warmupTime>1.25</warmupTime>
 			<range>38</range>
 			<burstShotCount>4</burstShotCount>
-			<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
+			<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
 			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_BoltANB_Sabot</defaultProjectile>
 			<soundCast>Shot_Bolterz</soundCast>
@@ -362,7 +362,7 @@
 			<warmupTime>1.25</warmupTime>
 			<range>52</range>
 			<burstShotCount>5</burstShotCount>
-			<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+			<ticksBetweenBurstShots>12</ticksBetweenBurstShots>
 			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_BoltANB_Sabot</defaultProjectile>
 			<soundCast>Shot_Bolterz</soundCast>
@@ -416,7 +416,7 @@
 			<warmupTime>2.25</warmupTime>
 			<range>52</range>
 			<burstShotCount>10</burstShotCount>
-			<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+			<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
 			<muzzleFlashScale>9</muzzleFlashScale>
 			<defaultProjectile>Bullet_BoltANB_Sabot</defaultProjectile>
 			<soundCast>Shot_Bolterz</soundCast>
@@ -438,7 +438,7 @@
 		</weaponTags>
 		<AllowWithRunAndGun>false</AllowWithRunAndGun>
 	</Operation>
-	
+
 		<!-- ====================== Imperial Cleansing Auto Cannon ====================== -->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ThingDef[defName="Gun_ImperialCleansingAutocannon"]/label</xpath>
@@ -478,7 +478,7 @@
 			<recoilAmount>3.75</recoilAmount>
 			<warmupTime>3</warmupTime>
 			<range>72</range>
-			<muzzleFlashScale>9</muzzleFlashScale>
+			<muzzleFlashScale>18</muzzleFlashScale>
 			<defaultProjectile>Bullet_20x105mmCharged</defaultProjectile>
 			<soundCast>Shot_Autocannon</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>
@@ -537,7 +537,7 @@
 			<recoilAmount>3.6</recoilAmount>
 			<warmupTime>1.25</warmupTime>
 			<range>21</range>
-			<muzzleFlashScale>9</muzzleFlashScale>
+			<muzzleFlashScale>12</muzzleFlashScale>
 			<defaultProjectile>Bullet_23x75mmR_Buck</defaultProjectile>
 			<soundCast>Shot_Remington870</soundCast>
 			<soundCastTail>GunTail_Heavy</soundCastTail>

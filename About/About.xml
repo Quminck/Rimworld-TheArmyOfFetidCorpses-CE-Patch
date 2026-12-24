@@ -45,6 +45,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044
 		</li>			
 	</modDependencies>
 	
+	<loadBefore>
+		<li>IssacZhuang.MuzzleFlash</li>
+	</loadBefore>
+	
 	<loadAfter>
 		<li>oskarpotocki.vanillafactionsexpanded.core</li>	
 		<li>CETeam.CombatExtended</li>

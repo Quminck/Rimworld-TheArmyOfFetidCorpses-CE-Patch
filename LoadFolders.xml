@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <loadFolders>
-	<v1.6>
+	<v1.7>
 		<li>/</li>
+		
+		<!-- DLC -->
 		<li IfModActive="Ludeon.RimWorld.Royalty">dlc/Royalty</li>
 		<li IfModActive="Ludeon.Rimworld.Biotech">dlc/Biotech</li>
-	</v1.6>
+		
+		<!-- Mod Patches -->
+		
+		<li IfModActive="IssacZhuang.MuzzleFlash">Patches/MuzzleFlash</li>
+	</v1.7>
 </loadFolders>

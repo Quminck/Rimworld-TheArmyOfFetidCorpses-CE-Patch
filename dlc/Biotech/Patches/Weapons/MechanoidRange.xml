@@ -138,7 +138,7 @@
 		</weaponTags>
 	</Operation>
 
-	<!-- ====================== Sentry centipede sheriff turret ====================== -->	 
+	<!-- ====================== Centipede sheriff sentry turret ====================== -->	 
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
 		<defName>Gun_SentryTurret</defName>
 		<statBases>
