@@ -38,6 +38,7 @@
 		or defName="Gun_ImperialCleansingBolter"
 		or defName="Gun_ImperialCleansingBolterMG"
 		or defName="Gun_ImperialCleansingAutocannon"
+		or defName="Gun_CleansingRocketLauncher"
 		
 		or defName="Gun_SuperSMG"
 		or defName="Gun_SuperShotGun"
@@ -397,7 +398,7 @@
 		<statBases>
 			<Mass>8.25</Mass>
 			<Bulk>10.5</Bulk>
-			<WorkToMake>72000</WorkToMake>
+			<WorkToMake>60000</WorkToMake>
 			<SwayFactor>1.8</SwayFactor>
 			<ShotSpread>0.06</ShotSpread>
 			<SightsEfficiency>1.2</SightsEfficiency>
@@ -459,7 +460,7 @@
 		<statBases>
 			<Mass>21</Mass>
 			<Bulk>17.5</Bulk>
-			<WorkToMake>82500</WorkToMake>
+			<WorkToMake>63000</WorkToMake>
 			<SwayFactor>2.8</SwayFactor>
 			<ShotSpread>0.03</ShotSpread>
 			<SightsEfficiency>2.5</SightsEfficiency>
@@ -519,7 +520,7 @@
 		<statBases>
 			<Mass>3.85</Mass>
 			<Bulk>10.4</Bulk>
-			<WorkToMake>35400</WorkToMake>
+			<WorkToMake>34000</WorkToMake>
 			<SwayFactor>1.3</SwayFactor>
 			<ShotSpread>0.11</ShotSpread>
 			<SightsEfficiency>1</SightsEfficiency>

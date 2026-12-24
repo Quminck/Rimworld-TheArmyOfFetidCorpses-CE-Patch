@@ -19,6 +19,10 @@
 	</Operation>
 	
 	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[defName="Gun_HeavyFlamer"]/statBases/MarketValue</xpath> 
+	</Operation>
+	
+	<Operation Class="PatchOperationRemove">
 		<xpath>Defs/ThingDef[defName="Gun_HeavyFlamer"]/comps/li[@Class="Necro.CompProperties_ReloadableWeapon"]</xpath> 
 	</Operation>			
 
@@ -48,8 +52,7 @@
 		<statBases>
 			<Mass>13</Mass>
 			<Bulk>12.5</Bulk>
-			<MarketValue>1100</MarketValue>
-			<WorkToMake>63000</WorkToMake>
+			<WorkToMake>48000</WorkToMake>
 			<SwayFactor>3.25</SwayFactor>
 			<ShotSpread>0.26</ShotSpread>
 			<SightsEfficiency>1</SightsEfficiency>
@@ -57,8 +60,8 @@
 			<RangedWeapon_Cooldown>0.95</RangedWeapon_Cooldown>
 		</statBases>
 		<costList>
-			<Steel>110</Steel>
-			<ComponentIndustrial>8</ComponentIndustrial>
+			<Steel>120</Steel>
+			<ComponentIndustrial>10</ComponentIndustrial>
 		</costList>
 		<Properties>
 			<verbClass>CombatExtended.Verb_ShootCE</verbClass>

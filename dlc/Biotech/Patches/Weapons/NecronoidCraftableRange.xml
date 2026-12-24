@@ -39,6 +39,18 @@
 			</tools>
 		</value>
 	</Operation>
+	
+	
+	
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[
+		   defName="Gun_Craftable_BoneshardRifle"
+		or defName="Gun_Craftable_AdvancedBoneshardRifle"
+		or defName="Gun_Craftable_BoneshardShotgun"
+		or defName="Gun_Craftable_BoneshardSniperRifle"
+		or defName="Gun_Craftable_BoneshardRapidBlaster"
+		]/statBases/MarketValue</xpath> 
+	</Operation>
 
 		<!-- ====================== Boneshard rifle craftable ====================== -->
 	<Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
@@ -46,8 +58,7 @@
 		<statBases>
 			<Mass>3.8</Mass>
 			<Bulk>8.7</Bulk>
-			<MarketValue>1600</MarketValue>
-			<WorkToMake>78000</WorkToMake>	
+			<WorkToMake>37000</WorkToMake>	
 			<SwayFactor>1.25</SwayFactor>
 			<ShotSpread>0.09</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
@@ -56,7 +67,7 @@
 		</statBases>
 		<costList>
 			<Steel>45</Steel>
-			<Plasteel>20</Plasteel>
+			<Plasteel>10</Plasteel>
 			<ComponentSpacer>1</ComponentSpacer>
 			<Necro_Meat>150</Necro_Meat>
 		</costList>					
@@ -93,8 +104,7 @@
 		<statBases>
 			<Mass>4.25</Mass>
 			<Bulk>9.3</Bulk>
-			<MarketValue>2250</MarketValue>
-			<WorkToMake>111000</WorkToMake>	
+			<WorkToMake>45000</WorkToMake>	
 			<SwayFactor>1.15</SwayFactor>
 			<ShotSpread>0.08</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
@@ -140,8 +150,7 @@
 		<statBases>
 			<Mass>3.4</Mass>
 			<Bulk>9.2</Bulk>
-			<MarketValue>1500</MarketValue>
-			<WorkToMake>75000</WorkToMake>	
+			<WorkToMake>37000</WorkToMake>	
 			<SwayFactor>1.3</SwayFactor>
 			<ShotSpread>0.17</ShotSpread>
 			<SightsEfficiency>1.0</SightsEfficiency>
@@ -149,8 +158,8 @@
 			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>							
 		</statBases>
 		<costList>
-			<Steel>50</Steel>
-			<Plasteel>20</Plasteel>
+			<Steel>45</Steel>
+			<Plasteel>15</Plasteel>
 			<ComponentSpacer>1</ComponentSpacer>
 			<Necro_Meat>175</Necro_Meat>
 		</costList>	
@@ -185,8 +194,7 @@
 		<statBases>
 			<Mass>4.2</Mass>
 			<Bulk>11.5</Bulk>
-			<MarketValue>1950</MarketValue>
-			<WorkToMake>85000</WorkToMake>	
+			<WorkToMake>48000</WorkToMake>	
 			<SwayFactor>1.45</SwayFactor>
 			<ShotSpread>0.04</ShotSpread>
 			<SightsEfficiency>1.50</SightsEfficiency>
@@ -229,8 +237,7 @@
 		<statBases>
 			<Mass>21.5</Mass>
 			<Bulk>15.4</Bulk>
-			<MarketValue>2650</MarketValue>
-			<WorkToMake>125000</WorkToMake>	
+			<WorkToMake>66000</WorkToMake>	
 			<SwayFactor>2.8</SwayFactor>
 			<ShotSpread>0.12</ShotSpread>
 			<SightsEfficiency>1.2</SightsEfficiency>
