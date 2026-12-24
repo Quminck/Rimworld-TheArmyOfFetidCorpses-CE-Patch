@@ -22,7 +22,7 @@
 			<Bulk>0.02</Bulk>
 		</statBases>
 		<graphicData>
-			<texPath>Things/Ammo/Toxic/Assault</texPath>
+			<texPath>Things/Ammo/Charged/MediumTox</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<tradeTags>
