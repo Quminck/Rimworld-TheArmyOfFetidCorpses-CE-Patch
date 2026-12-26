@@ -79,7 +79,7 @@
 	
 			<!-- ==================== Recipes ========================== -->	
 			
-	<RecipeDef ParentName="AmmoRecipeBase">
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
 		<defName>MakeAmmo_23x75mmR_CleansingBuck</defName>
 		<label>make 23x75mmR (Buck-CL) shell x200</label>
 		<description>Craft 200 23x75mmR (Buck-CL).</description>
@@ -120,12 +120,14 @@
 		<workAmount>4500</workAmount>
 	</RecipeDef>
 
-	<RecipeDef ParentName="AmmoRecipeBase">
+	<RecipeDef ParentName="AdvancedAmmoRecipeBase">
 		<defName>MakeAmmo_23x75mmR_CleansingSlug</defName>
 		<label>make 23x75mmR (Slug-CL) shell x200</label>
 		<description>Craft 200 23x75mmR (Slug-CL).</description>
 		<jobString>Making 23x75mmR (Slug-CL)</jobString>
-		<researchPrerequisite>CleansingWeapons</researchPrerequisite>	
+		<researchPrerequisites>
+			<li>CleansingWeapons</li>
+		</researchPrerequisites>	
 		<ingredients>
 			<li>
 				<filter>
