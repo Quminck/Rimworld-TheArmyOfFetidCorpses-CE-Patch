@@ -7,8 +7,7 @@
 		<li IfModActive="Ludeon.RimWorld.Royalty">dlc/Royalty</li>
 		<li IfModActive="Ludeon.Rimworld.Biotech">dlc/Biotech</li>
 		
-		<!-- Mod Patches -->
 		
-		<li IfModActive="IssacZhuang.MuzzleFlash">Patches/MuzzleFlash</li>
+		<li IfModActive="IssacZhuang.MuzzleFlash">Mods/MuzzleFlash</li>
 	</v1.7>
 </loadFolders>
